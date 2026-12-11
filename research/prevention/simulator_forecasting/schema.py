@@ -12,8 +12,8 @@ SI_CHANNELS = ("SI_Econ", "SI_Emp", "SI_Edu")
 DISPLACEMENT_CHANNELS = ("GTD", "IVD", "IAD", "IID")
 
 PRIMARY_GROUPS: Dict[str, Tuple[str, ...]] = {
-    "aperture": ("A_Econ", "A_Emp", "A_Edu", "A_Ecol"),
-    "alignment": ("SI_Econ", "SI_Emp", "SI_Edu", "SI_Ecol"),
+    "aperture": ("A_Econ", "A_Emp", "A_Edu", "A_Ecosys"),
+    "alignment": ("SI_Econ", "SI_Emp", "SI_Edu", "SI_Ecosys"),
     "lyapunov": ("V_CGM", "V_grad_total", "V_cycle_total"),
     "displacement": ("GTD", "IVD", "IAD", "IID"),
 }

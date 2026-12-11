@@ -161,7 +161,7 @@ SECONDS_PER_DAY = 86400.0
 # Domain rotation (4 days = 1 full domain cycle)
 # Each domain gets one "day" in the governance cycle:
 #   Day 1: Economy (CS), Day 2: Employment (UNA),
-#   Day 3: Education (ONA), Day 4: Ecology (BU)
+#   Day 3: Education (ONA), Day 4: Ecosystem (BU)
 SECONDS_PER_DOMAIN_CYCLE = 4 * SECONDS_PER_DAY
 
 # Solar gyration (1 year)

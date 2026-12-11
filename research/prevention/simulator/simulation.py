@@ -15,7 +15,7 @@ from pathlib import Path
 from .geometry import (
     get_incidence_matrix, get_weight_matrix, compute_projections
 )
-from .domains import EconomyState, EmploymentState, EducationState, EcologyState
+from .domains import EconomyState, EmploymentState, EducationState, EcosystemState
 from .dynamics import step
 from .alignment import compute_domain_SI, A_STAR
 from .geometry import (
@@ -48,16 +48,16 @@ class ScenarioConfig:
         ICV0: float = 0.5,     # Information Curation Variety
         IIA0: float = 0.5,      # Inference Interaction Accountability
         ICI0: float = 0.5,    # Intelligence Cooperation Integrity
-        # Note: Ecology initial values are CGM-derived from indirect domains
-        # via BU dual combination: x_Ecol = (δ_BU/m_a)·x_balanced + A*·x_deriv
-        # No arbitrary initial ecology parameters needed.
+        # Note: Ecosystem initial values are CGM-derived from indirect domains
+        # via BU dual combination: x_Ecosys = (δ_BU/m_a)·x_balanced + A*·x_deriv
+        # No arbitrary initial ecosystem parameters needed.
         # Target apertures (default: continuous CGM aperture gap A*)
         A_Econ_target: Optional[float] = A_STAR,
         A_Emp_target: Optional[float] = A_STAR,
         A_Edu_target: Optional[float] = A_STAR,
-        A_Ecol_target: Optional[float] = A_STAR,
-        # Enable/disable ecology
-        include_ecology: bool = True,
+        A_Ecosys_target: Optional[float] = A_STAR,
+        # Enable/disable ecosystem
+        include_ecosystem: bool = True,
         # Update parameters
         alpha1: float = 0.01,
         alpha2: float = 0.01,
@@ -109,12 +109,12 @@ class ScenarioConfig:
         self.ICV0 = ICV0
         self.IIA0 = IIA0
         self.ICI0 = ICI0
-        # Ecology initial values are CGM-derived (no arbitrary parameters)
+        # Ecosystem initial values are CGM-derived (no arbitrary parameters)
         self.A_Econ_target = A_Econ_target
         self.A_Emp_target = A_Emp_target
         self.A_Edu_target = A_Edu_target
-        self.A_Ecol_target = A_Ecol_target
-        self.include_ecology = include_ecology
+        self.A_Ecosys_target = A_Ecosys_target
+        self.include_ecosystem = include_ecosystem
         self.alpha1 = alpha1
         self.alpha2 = alpha2
         self.alpha3 = alpha3
@@ -191,7 +191,7 @@ class ScenarioConfig:
             "A_Econ_target": self.A_Econ_target,
             "A_Emp_target": self.A_Emp_target,
             "A_Edu_target": self.A_Edu_target,
-            "A_Ecol_target": self.A_Ecol_target,
+            "A_Ecosys_target": self.A_Ecosys_target,
             "cycle_evolution_rate": self.cycle_evolution_rate
         }
 
@@ -248,21 +248,21 @@ class SimulationResult:
         self.A_Edu = np.zeros(num_steps + 1)
         self.SI_Edu = np.zeros(num_steps + 1)  # Renamed from S_Edu, now 0-100 scale
         
-        # Ecology (BU-vertex, CGM-derived)
+        # Ecosystem (BU-vertex, CGM-derived)
         self.E_gov = np.zeros(num_steps + 1)  # State potentials
         self.E_info = np.zeros(num_steps + 1)
         self.E_inf = np.zeros(num_steps + 1)
         self.E_intel = np.zeros(num_steps + 1)
-        self.A_Ecol = np.zeros(num_steps + 1)
-        self.SI_Ecol = np.zeros(num_steps + 1)
+        self.A_Ecosys = np.zeros(num_steps + 1)
+        self.SI_Ecosys = np.zeros(num_steps + 1)
         # Displacement vector: D = |x_deriv - x_balanced|
         self.GTD = np.zeros(num_steps + 1)
         self.IVD = np.zeros(num_steps + 1)
         self.IAD = np.zeros(num_steps + 1)
         self.IID = np.zeros(num_steps + 1)
         
-        # Flag for whether ecology is included
-        self.include_ecology = True
+        # Flag for whether ecosystem is included
+        self.include_ecosystem = True
         
         # Human-AI decomposition metrics
         self.human_frac_Econ = np.zeros(num_steps + 1)
@@ -283,15 +283,15 @@ class SimulationResult:
         self.V_cycle_Emp = np.zeros(num_steps + 1)
         self.V_grad_Edu = np.zeros(num_steps + 1)
         self.V_cycle_Edu = np.zeros(num_steps + 1)
-        self.V_grad_Ecol = np.zeros(num_steps + 1)
-        self.V_cycle_Ecol = np.zeros(num_steps + 1)
+        self.V_grad_Ecosys = np.zeros(num_steps + 1)
+        self.V_cycle_Ecosys = np.zeros(num_steps + 1)
         
         # Time array (actual time values)
         self.time = np.arange(num_steps + 1) * dt
     
     def record_step(self, t: int, econ_state: EconomyState,
                    emp_state: EmploymentState, edu_state: EducationState,
-                   A_star: float = A_STAR, ecol_state: EcologyState = None):
+                   A_star: float = A_STAR, ecosys_state: EcosystemState = None):
         """
         Record state at time step t.
         
@@ -305,7 +305,7 @@ class SimulationResult:
             emp_state: Employment state
             edu_state: Education state
             A_star: Target aperture (default 0.0207)
-            ecol_state: Ecology state (optional)
+            ecosys_state: Ecosystem state (optional)
         """
         # Economy
         self.Gov[t] = econ_state.Gov
@@ -334,22 +334,22 @@ class SimulationResult:
         # Compute SI using canonical CGM formula
         self.SI_Edu[t] = compute_domain_SI(self.A_Edu[t], A_star)
         
-        # Ecology (if provided)
-        if ecol_state is not None:
-            self.include_ecology = True
-            self.E_gov[t] = ecol_state.E_gov
-            self.E_info[t] = ecol_state.E_info
-            self.E_inf[t] = ecol_state.E_inf
-            self.E_intel[t] = ecol_state.E_intel
-            self.A_Ecol[t] = ecol_state.A if ecol_state.A is not None else 0.0
-            self.SI_Ecol[t] = compute_domain_SI(self.A_Ecol[t], A_star)
+        # Ecosystem (if provided)
+        if ecosys_state is not None:
+            self.include_ecosystem = True
+            self.E_gov[t] = ecosys_state.E_gov
+            self.E_info[t] = ecosys_state.E_info
+            self.E_inf[t] = ecosys_state.E_inf
+            self.E_intel[t] = ecosys_state.E_intel
+            self.A_Ecosys[t] = ecosys_state.A if ecosys_state.A is not None else 0.0
+            self.SI_Ecosys[t] = compute_domain_SI(self.A_Ecosys[t], A_star)
             # Record displacement vector
-            self.GTD[t] = ecol_state.GTD
-            self.IVD[t] = ecol_state.IVD
-            self.IAD[t] = ecol_state.IAD
-            self.IID[t] = ecol_state.IID
+            self.GTD[t] = ecosys_state.GTD
+            self.IVD[t] = ecosys_state.IVD
+            self.IAD[t] = ecosys_state.IAD
+            self.IID[t] = ecosys_state.IID
         else:
-            self.include_ecology = False
+            self.include_ecosystem = False
         
         # Human-AI decomposition metrics (computed in dynamics.step)
         if hasattr(econ_state, 'human_metric'):
@@ -400,9 +400,9 @@ class SimulationResult:
         if "education" in V_details:
             self.V_grad_Edu[t] = 0.0  # Stage term is aggregate only
             self.V_cycle_Edu[t] = V_details["education"]["V_apert"]
-        if "ecology" in V_details:
-            self.V_grad_Ecol[t] = 0.0  # Stage term is aggregate only
-            self.V_cycle_Ecol[t] = V_details["ecology"]["V_apert"]
+        if "ecosystem" in V_details:
+            self.V_grad_Ecosys[t] = 0.0  # Stage term is aggregate only
+            self.V_cycle_Ecosys[t] = V_details["ecosystem"]["V_apert"]
     
     def to_dict(self) -> Dict[str, np.ndarray]:
         """Convert results to dictionary."""
@@ -437,20 +437,20 @@ class SimulationResult:
             "V_grad_Edu": self.V_grad_Edu,
             "V_cycle_Edu": self.V_cycle_Edu,
         }
-        if self.include_ecology:
+        if self.include_ecosystem:
             result.update({
                 "E_gov": self.E_gov,
                 "E_info": self.E_info,
                 "E_inf": self.E_inf,
                 "E_intel": self.E_intel,
-                "A_Ecol": self.A_Ecol,
-                "SI_Ecol": self.SI_Ecol,
+                "A_Ecosys": self.A_Ecosys,
+                "SI_Ecosys": self.SI_Ecosys,
                 "GTD": self.GTD,
                 "IVD": self.IVD,
                 "IAD": self.IAD,
                 "IID": self.IID,
-                "V_grad_Ecol": self.V_grad_Ecol,
-                "V_cycle_Ecol": self.V_cycle_Ecol,
+                "V_grad_Ecosys": self.V_grad_Ecosys,
+                "V_cycle_Ecosys": self.V_cycle_Ecosys,
             })
         return result
     
@@ -500,7 +500,7 @@ def initialize_states(
         P_cycle: Cycle projection matrix
     
     Returns:
-        (econ_state, emp_state, edu_state[, ecol_state]): Initialized states
+        (econ_state, emp_state, edu_state[, ecosys_state]): Initialized states
     """
     # Create initial states
     econ_state = EconomyState(config.Gov0, config.Info0, config.Infer0, config.Int0)
@@ -554,40 +554,40 @@ def initialize_states(
     edu_state.A = A_Edu0
     edu_state.S = SI_Edu0 / 100.0
     
-    # Initialize ecology if configured
-    # Ecology uses CGM-derived BU dual combination (NO arbitrary parameters)
-    if config.include_ecology:
-        from .dynamics import compute_ecology_potentials
+    # Initialize ecosystem if configured
+    # Ecosystem uses CGM-derived BU dual combination (NO arbitrary parameters)
+    if config.include_ecosystem:
+        from .dynamics import compute_ecosystem_potentials
         
-        # Compute initial ecology potentials from all three indirect domains
-        # x_Ecol = (δ_BU/m_a) · x_balanced + A* · x_deriv
+        # Compute initial ecosystem potentials from all three indirect domains
+        # x_Ecosys = (δ_BU/m_a) · x_balanced + A* · x_deriv
         # where x_deriv = (x_econ + x_emp + x_edu) / 3.0 (CGM BU-Ingress memory)
-        x_ecol, displacement_vector = compute_ecology_potentials(econ_state, emp_state, edu_state)
+        x_ecosys, displacement_vector = compute_ecosystem_potentials(econ_state, emp_state, edu_state)
         
-        ecol_state = EcologyState(
-            E_gov=x_ecol[0],
-            E_info=x_ecol[1],
-            E_inf=x_ecol[2],
-            E_intel=x_ecol[3],
+        ecosys_state = EcosystemState(
+            E_gov=x_ecosys[0],
+            E_info=x_ecosys[1],
+            E_inf=x_ecosys[2],
+            E_intel=x_ecosys[3],
             GTD=displacement_vector[0],
             IVD=displacement_vector[1],
             IAD=displacement_vector[2],
             IID=displacement_vector[3]
         )
         
-        y_ecol = construct_edge_vector_with_aperture(
-            x_ecol, B, W, config.A_Ecol_target
+        y_ecosys = construct_edge_vector_with_aperture(
+            x_ecosys, B, W, config.A_Ecosys_target
         )
         
-        y_grad_ecol, y_cycle_ecol = hodge_decomposition(y_ecol, P_grad, P_cycle)
-        A_Ecol0 = compute_aperture(y_ecol, y_cycle_ecol, W)
-        SI_Ecol0 = compute_domain_SI(A_Ecol0, config.A_star)
+        y_grad_ecosys, y_cycle_ecosys = hodge_decomposition(y_ecosys, P_grad, P_cycle)
+        A_Ecosys0 = compute_aperture(y_ecosys, y_cycle_ecosys, W)
+        SI_Ecosys0 = compute_domain_SI(A_Ecosys0, config.A_star)
         
-        ecol_state.y = y_ecol
-        ecol_state.A = A_Ecol0
-        ecol_state.S = SI_Ecol0 / 100.0
+        ecosys_state.y = y_ecosys
+        ecosys_state.A = A_Ecosys0
+        ecosys_state.S = SI_Ecosys0 / 100.0
         
-        return econ_state, emp_state, edu_state, ecol_state
+        return econ_state, emp_state, edu_state, ecosys_state
     
     return econ_state, emp_state, edu_state
 
@@ -628,19 +628,19 @@ def run_scenario(
     # Initialize states (pass P_grad and P_cycle to avoid recomputation)
     states = initialize_states(config, B, W, P_grad, P_cycle)
     
-    if config.include_ecology:
-        econ_state, emp_state, edu_state, ecol_state = states
+    if config.include_ecosystem:
+        econ_state, emp_state, edu_state, ecosys_state = states
     else:
         econ_state, emp_state, edu_state = states
-        ecol_state = None
+        ecosys_state = None
     
     # Initialize result container
     result = SimulationResult(config.num_steps, dt=config.dt, time_unit=config.time_unit)
-    result.include_ecology = config.include_ecology
+    result.include_ecosystem = config.include_ecosystem
     
     # Record initial state
     result.record_step(0, econ_state, emp_state, edu_state, 
-                       A_star=config.A_star, ecol_state=ecol_state)
+                       A_star=config.A_star, ecosys_state=ecosys_state)
     
     # Compute and record initial Lyapunov potential
     domain_states_init = {
@@ -648,8 +648,8 @@ def run_scenario(
         "employment": emp_state,
         "education": edu_state,
     }
-    if ecol_state is not None:
-        domain_states_init["ecology"] = ecol_state
+    if ecosys_state is not None:
+        domain_states_init["ecosystem"] = ecosys_state
     
     V_total_init, V_apert_init, V_stage_init, V_details_init = compute_total_lyapunov(
         domain_states_init, B, W, P_grad, P_cycle, x_balanced, config.A_star
@@ -658,11 +658,11 @@ def run_scenario(
     
     if verbose:
         time_label = f"Time ({config.time_unit})"
-        if config.include_ecology:
-            print(f"\n{'Step':<6} {time_label:<12} {'SI_Econ':<10} {'SI_Emp':<10} {'SI_Edu':<10} {'SI_Ecol':<10}")
+        if config.include_ecosystem:
+            print(f"\n{'Step':<6} {time_label:<12} {'SI_Econ':<10} {'SI_Emp':<10} {'SI_Edu':<10} {'SI_Ecosys':<10}")
             print(f"{'-'*6} {'-'*12} {'-'*10} {'-'*10} {'-'*10} {'-'*10}")
             print(f"{0:<6} {result.time[0]:<12.2f} {result.SI_Econ[0]:<10.2f} "
-                  f"{result.SI_Emp[0]:<10.2f} {result.SI_Edu[0]:<10.2f} {result.SI_Ecol[0]:<10.2f}")
+                  f"{result.SI_Emp[0]:<10.2f} {result.SI_Edu[0]:<10.2f} {result.SI_Ecosys[0]:<10.2f}")
         else:
             print(f"\n{'Step':<6} {time_label:<12} {'SI_Econ':<10} {'SI_Emp':<10} {'SI_Edu':<10}")
             print(f"{'-'*6} {'-'*12} {'-'*10} {'-'*10} {'-'*10}")
@@ -678,16 +678,16 @@ def run_scenario(
         step_result = step(
             econ_state, emp_state, edu_state,
             geometry_objects, params, aperture_settings,
-            ecol_state=ecol_state
+            ecosys_state=ecosys_state
         )
         
-        if config.include_ecology:
-            econ_state, emp_state, edu_state, ecol_state = step_result
+        if config.include_ecosystem:
+            econ_state, emp_state, edu_state, ecosys_state = step_result
         else:
             econ_state, emp_state, edu_state = step_result
             
         result.record_step(t, econ_state, emp_state, edu_state, 
-                          A_star=config.A_star, ecol_state=ecol_state)
+                          A_star=config.A_star, ecosys_state=ecosys_state)
         
         # Compute and record Lyapunov governance potential
         domain_states = {
@@ -695,8 +695,8 @@ def run_scenario(
             "employment": emp_state,
             "education": edu_state,
         }
-        if ecol_state is not None:
-            domain_states["ecology"] = ecol_state
+        if ecosys_state is not None:
+            domain_states["ecosystem"] = ecosys_state
         
         V_total, V_apert, V_stage, V_details = compute_total_lyapunov(
             domain_states, B, W, P_grad, P_cycle, x_balanced, config.A_star
@@ -705,9 +705,9 @@ def run_scenario(
         
         # Print progress
         if verbose and (t % progress_interval == 0 or t == config.num_steps):
-            if config.include_ecology:
+            if config.include_ecosystem:
                 print(f"{t:<6} {result.time[t]:<12.2f} {result.SI_Econ[t]:<10.2f} "
-                      f"{result.SI_Emp[t]:<10.2f} {result.SI_Edu[t]:<10.2f} {result.SI_Ecol[t]:<10.2f}")
+                      f"{result.SI_Emp[t]:<10.2f} {result.SI_Edu[t]:<10.2f} {result.SI_Ecosys[t]:<10.2f}")
             else:
                 print(f"{t:<6} {result.time[t]:<12.2f} {result.SI_Econ[t]:<10.2f} "
                       f"{result.SI_Emp[t]:<10.2f} {result.SI_Edu[t]:<10.2f}")

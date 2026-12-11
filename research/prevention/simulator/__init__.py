@@ -2,7 +2,7 @@
 Post-AGI-ASI Governance Simulator
 
 A simulator for Gyroscopic Global Governance using tetrahedral Hodge decomposition
-to model economy, employment, education, and ecology in post-AGI societies.
+to model economy, employment, education, and ecosystem in post-AGI societies.
 
 Implements the Common Governance Model (CGM) with four CGM elements
 (Governance, Information, Inference, Intelligence) organized within the
@@ -26,7 +26,7 @@ CGM Stages map to domains:
   - Employment: Intelligence Cooperation (ICo)
   - Education: Intelligence Cooperation Integrity (ICI)
 
-Ecology (CGM–Gyroscope–THM) aggregates all three indirect domains:
+Ecosystem (CGM–Gyroscope–THM) aggregates all three indirect domains:
 - E_gov: aggregates (Gov + GM + GMT) → yields GTD as displacement
 - E_info: aggregates (Info + ICu + ICV) → yields IVD as displacement
 - E_inf: aggregates (Infer + IInter + IIA) → yields IAD as displacement
@@ -36,10 +36,10 @@ Four domains form a higher-level tetrahedron (meta-K₄):
 - V₁: Economy (CGM) - responds to Education (closed loop: Education → Economy → Employment → Education)
 - V₂: Employment (Gyroscope) - responds to Economy
 - V₃: Education (THM) - responds to Employment
-- V₄: Ecology (CGM–Gyroscope–THM) - BU dual combination of all three indirect domains
+- V₄: Ecosystem (CGM–Gyroscope–THM) - BU dual combination of all three indirect domains
 
-Ecology is computed via BU dual combination (NO arbitrary parameters):
-    x_Ecol = (δ_BU/m_a) · x_balanced + A* · x_deriv
+Ecosystem is computed via BU dual combination (NO arbitrary parameters):
+    x_Ecosys = (δ_BU/m_a) · x_balanced + A* · x_deriv
 
 Where δ_BU/m_a ≈ 0.9793 (Ingress memory) and A* ≈ 0.0207 (Egress actuality).
 
@@ -55,7 +55,7 @@ Time scales for physical interpretation of dt:
 Modules:
     - cgm_constants: CGM invariants, stage weights, time scales, derived coefficients
     - geometry: K4 tetrahedral structure and Hodge decomposition
-    - domains: State classes for Economy, Employment, Education, and Ecology
+    - domains: State classes for Economy, Employment, Education, and Ecosystem
     - alignment: Superintelligence Index (SI) computation per domain
     - dynamics: CGM stage-structured update rules
     - simulation: Scenario configuration and simulation runner
@@ -94,7 +94,7 @@ from .domains import (
     EconomyState,
     EmploymentState,
     EducationState,
-    EcologyState
+    EcosystemState
 )
 
 from .alignment import (
@@ -109,7 +109,7 @@ from .dynamics import (
     update_economy_potentials,
     update_employment_potentials,
     update_education_potentials,
-    compute_ecology_potentials,
+    compute_ecosystem_potentials,
     step,
     get_default_params
 )
@@ -151,7 +151,7 @@ __all__ = [
     "EconomyState",
     "EmploymentState",
     "EducationState",
-    "EcologyState",
+    "EcosystemState",
     # Alignment
     "extract_alignment_metrics",
     "compute_alignment_index",
@@ -162,7 +162,7 @@ __all__ = [
     "update_economy_potentials",
     "update_employment_potentials",
     "update_education_potentials",
-    "compute_ecology_potentials",
+    "compute_ecosystem_potentials",
     "step",
     "get_default_params",
     # Simulation

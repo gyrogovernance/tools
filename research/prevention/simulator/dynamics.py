@@ -8,7 +8,7 @@ Cross-domain flows:
     - α: Education → Economy (closed loop: Education → Economy → Employment → Education)
     - β: Economy → Employment
     - γ: Employment → Education
-    - Ecology: BU dual combination of all three indirect domains
+    - Ecosystem: BU dual combination of all three indirect domains
 
 Reference: CGM Paper Section 4
 """
@@ -16,7 +16,7 @@ Reference: CGM Paper Section 4
 import numpy as np
 from typing import Dict, Optional, Tuple
 
-from .domains import EconomyState, EmploymentState, EducationState, EcologyState
+from .domains import EconomyState, EmploymentState, EducationState, EcosystemState
 from .geometry import (
     hodge_decomposition, compute_aperture, get_cycle_basis
 )
@@ -301,19 +301,19 @@ def update_education_potentials(
     return x_next
 
 
-def compute_ecology_potentials(
+def compute_ecosystem_potentials(
     econ_state: EconomyState,
     emp_state: EmploymentState,
     edu_state: EducationState
 ) -> tuple:
     """
-    Computes ecology potentials via BU dual combination (CGM-derived).
+    Computes ecosystem potentials via BU dual combination (CGM-derived).
     
-    Ecology as the BU-vertex domain is a convex combination of:
+    Ecosystem as the BU-vertex domain is a convex combination of:
     - Canonical balanced memory (Ingress): 97.93% weight
     - Current indirect domains state (Egress): 2.07% weight
     
-    x_Ecol = (δ_BU/m_a) · x_balanced + A* · x_deriv
+    x_Ecosys = (δ_BU/m_a) · x_balanced + A* · x_deriv
     
     This uses NO arbitrary parameters. All weights derive from CGM:
     - δ_BU/m_a ≈ 0.9793 (BU duality ratio, Ingress weight)
@@ -327,8 +327,8 @@ def compute_ecology_potentials(
         edu_state: Current education state.
     
     Returns:
-        tuple: (x_ecol, displacement_vector) where:
-            - x_ecol: Ecology state potentials [E_gov, E_info, E_inf, E_intel]
+        tuple: (x_ecosys, displacement_vector) where:
+            - x_ecosys: Ecosystem state potentials [E_gov, E_info, E_inf, E_intel]
               (BU-vertex stage coordinates)
             - displacement_vector: [GTD, IVD, IAD, IID] = |x_deriv - x_balanced|
               (THM displacement magnitudes)
@@ -357,10 +357,10 @@ def compute_ecology_potentials(
     displacement_vector = np.abs(x_deriv - x_balanced)
     
     # BU dual combination: Ingress memory + Egress actuality
-    # x_Ecol = (δ_BU/m_a) · x_balanced + A* · x_deriv
-    x_ecol = BU_DUALITY_RATIO * x_balanced + A_STAR * x_deriv
+    # x_Ecosys = (δ_BU/m_a) · x_balanced + A* · x_deriv
+    x_ecosys = BU_DUALITY_RATIO * x_balanced + A_STAR * x_deriv
     
-    return x_ecol, displacement_vector
+    return x_ecosys, displacement_vector
 
 
 def update_cycle_component(
@@ -444,7 +444,7 @@ def step(
     geometry_objects: Dict,
     params: Dict[str, float],
     scenario_aperture_settings: Dict[str, Optional[float]],
-    ecol_state: EcologyState = None
+    ecosys_state: EcosystemState = None
 ) -> tuple:
     """
     Performs one time step for all domains.
@@ -459,12 +459,12 @@ def step(
             - "A_Econ_target": Target aperture for economy
             - "A_Emp_target": Target aperture for employment
             - "A_Edu_target": Target aperture for education
-            - "A_Ecol_target": Target aperture for ecology
+            - "A_Ecosys_target": Target aperture for ecosystem
             - "cycle_evolution_rate": Rate of cycle adjustment (None for canonical)
-        ecol_state: Ecology state (optional for backward compatibility).
+        ecosys_state: Ecosystem state (optional for backward compatibility).
     
     Returns:
-        (econ_state_new, emp_state_new, edu_state_new[, ecol_state_new]): Updated states.
+        (econ_state_new, emp_state_new, edu_state_new[, ecosys_state_new]): Updated states.
     """
     B = geometry_objects["B"]
     W = geometry_objects["W"]
@@ -482,8 +482,8 @@ def step(
     # Update potentials (vertex values)
     x_econ_next = update_economy_potentials(econ_state, edu_state, params)
     
-    # Note: Ecology feedback is now implicit through the BU dual combination
-    # No arbitrary λ parameters - ecology affects economy through structural coupling
+    # Note: Ecosystem feedback is now implicit through the BU dual combination
+    # No arbitrary λ parameters - ecosystem affects economy through structural coupling
     
     x_emp_next, emp_scale = update_employment_potentials(emp_state, econ_state, params)
     x_edu_next = update_education_potentials(edu_state, econ_state, emp_state, params)
@@ -595,13 +595,13 @@ def step(
         edu_state_new.human_metric = 0.0
         edu_state_new.ai_metric = 0.0
     
-    # Process ecology if state provided
-    # Ecology uses CGM-derived BU dual combination (NO arbitrary parameters)
-    if ecol_state is not None:
-        A_Ecol_target = A_star
+    # Process ecosystem if state provided
+    # Ecosystem uses CGM-derived BU dual combination (NO arbitrary parameters)
+    if ecosys_state is not None:
+        A_Ecosys_target = A_star
         
-        # Compute ecology potentials via BU dual combination
-        # x_Ecol = (δ_BU/m_a) · x_balanced + A* · x_deriv
+        # Compute ecosystem potentials via BU dual combination
+        # x_Ecosys = (δ_BU/m_a) · x_balanced + A* · x_deriv
         # Uses updated indirect domain states
         temp_econ = EconomyState(
             x_econ_next[0], x_econ_next[1], x_econ_next[2], x_econ_next[3]
@@ -613,38 +613,38 @@ def step(
             x_edu_next[0], x_edu_next[1], x_edu_next[2], x_edu_next[3]
         )
         
-        x_ecol_next, displacement_vector = compute_ecology_potentials(temp_econ, temp_emp, temp_edu)
+        x_ecosys_next, displacement_vector = compute_ecosystem_potentials(temp_econ, temp_emp, temp_edu)
         
         # Compute gradient component
-        y_grad_ecol = B.T @ x_ecol_next
-        y_ecol_current = ecol_state.y if ecol_state.y is not None else y_grad_ecol
+        y_grad_ecosys = B.T @ x_ecosys_next
+        y_ecosys_current = ecosys_state.y if ecosys_state.y is not None else y_grad_ecosys
         
         # Update cycle component
-        c_ecol_next = update_cycle_component(
-            y_ecol_current, y_grad_ecol, A_Ecol_target, B, W, P_cycle, cycle_rate
+        c_ecosys_next = update_cycle_component(
+            y_ecosys_current, y_grad_ecosys, A_Ecosys_target, B, W, P_cycle, cycle_rate
         )
         
         # Construct edge vector
-        y_ecol_next = y_grad_ecol + c_ecol_next
+        y_ecosys_next = y_grad_ecosys + c_ecosys_next
         
         # Hodge decomposition and aperture
-        y_grad_ecol_decomp, y_cycle_ecol = hodge_decomposition(y_ecol_next, P_grad, P_cycle)
-        A_Ecol_next = compute_aperture(y_ecol_next, y_cycle_ecol, W)
-        SI_ecol_next = compute_domain_SI(A_Ecol_next, A_star)
+        y_grad_ecosys_decomp, y_cycle_ecosys = hodge_decomposition(y_ecosys_next, P_grad, P_cycle)
+        A_Ecosys_next = compute_aperture(y_ecosys_next, y_cycle_ecosys, W)
+        SI_Ecosys_next = compute_domain_SI(A_Ecosys_next, A_star)
         
-        # Create new ecology state with displacement vector
-        ecol_state_new = EcologyState(
-            E_gov=x_ecol_next[0],
-            E_info=x_ecol_next[1],
-            E_inf=x_ecol_next[2],
-            E_intel=x_ecol_next[3],
-            y=y_ecol_next, A=A_Ecol_next, S=SI_ecol_next / 100.0,
+        # Create new ecosystem state with displacement vector
+        ecosys_state_new = EcosystemState(
+            E_gov=x_ecosys_next[0],
+            E_info=x_ecosys_next[1],
+            E_inf=x_ecosys_next[2],
+            E_intel=x_ecosys_next[3],
+            y=y_ecosys_next, A=A_Ecosys_next, S=SI_Ecosys_next / 100.0,
             GTD=displacement_vector[0],
             IVD=displacement_vector[1],
             IAD=displacement_vector[2],
             IID=displacement_vector[3]
         )
         
-        return econ_state_new, emp_state_new, edu_state_new, ecol_state_new
+        return econ_state_new, emp_state_new, edu_state_new, ecosys_state_new
     
     return econ_state_new, emp_state_new, edu_state_new

@@ -9,7 +9,7 @@ CGM fixes two types of invariants:
 1. BU dynamic (aperture) per domain:
    - Aperture A_D = ||y_cycle||²_W / ||y||²_W should converge to A*.
 
-2. BU memory (stage profile) at Ecology:
+2. BU memory (stage profile) at Ecosystem:
    - Aggregate indirect vertex profile x_deriv = (x_Econ + x_Emp + x_Edu)/3
      should converge to x_balanced = [w_CS, w_UNA, w_ONA, w_BU].
 
@@ -91,7 +91,7 @@ def compute_total_lyapunov(
 
     Args:
         domain_states: Dict mapping domain name ("economy", "employment",
-                       "education", optionally "ecology") to DomainStateBase.
+                       "education", optionally "ecosystem") to DomainStateBase.
         B: 4x6 incidence matrix.
         W: 6x6 weight matrix.
         P_grad: 6x6 gradient projection matrix.
@@ -136,7 +136,7 @@ def compute_total_lyapunov(
         }
 
     # --- 2. Aggregate stage-profile displacement (Economy, Employment, Education) ---
-    # We only aggregate the three indirect domains; Ecology is BU dual.
+    # We only aggregate the three indirect domains; Ecosystem is BU dual.
     x_econ = domain_states["economy"].to_potential_vector()
     x_emp = domain_states["employment"].to_potential_vector()
     x_edu = domain_states["education"].to_potential_vector()

@@ -515,12 +515,12 @@ A_Edu_next = compute_aperture(y_edu_next, y_cycle_edu, W)
 
 **File**: `research/prevention/simulator/dynamics.py` (lines 512-525)
 
-For ecology domain (if included):
+For ecosystem domain (if included):
 
 ```python
 # Hodge decomposition and aperture
-y_grad_ecol_decomp, y_cycle_ecol = hodge_decomposition(y_ecol_next, P_grad, P_cycle)
-A_Ecol_next = compute_aperture(y_ecol_next, y_cycle_ecol, W)
+y_grad_ecosys_decomp, y_cycle_ecosys = hodge_decomposition(y_ecosys_next, P_grad, P_cycle)
+A_Ecosys_next = compute_aperture(y_ecosys_next, y_cycle_ecosys, W)
 ```
 
 **File**: `research/prevention/simulator/dynamics.py` (lines 630-632)
@@ -549,12 +549,12 @@ SI_Edu0 = compute_domain_SI(A_Edu0, config.A_star)
 
 **File**: `research/prevention/simulator/simulation.py` (lines 529-540)
 
-For ecology domain:
+For ecosystem domain:
 
 ```python
-y_grad_ecol, y_cycle_ecol = hodge_decomposition(y_ecol, P_grad, P_cycle)
-A_Ecol0 = compute_aperture(y_ecol, y_cycle_ecol, W)
-SI_Ecol0 = compute_domain_SI(A_Ecol0, config.A_star)
+y_grad_ecosys, y_cycle_ecosys = hodge_decomposition(y_ecosys, P_grad, P_cycle)
+A_Ecosys0 = compute_aperture(y_ecosys, y_cycle_ecosys, W)
+SI_Ecosys0 = compute_domain_SI(A_Ecosys0, config.A_star)
 ```
 
 **File**: `research/prevention/simulator/simulation.py` (lines 582-584)

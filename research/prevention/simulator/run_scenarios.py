@@ -494,7 +494,7 @@ if __name__ == "__main__":
     print("=" * 10)
     print("Summary - SI Values")
     print("=" * 10)
-    print(f"{'Scenario':<35} {'kappa':>8} {'SI_Econ':>10} {'SI_Emp':>10} {'SI_Edu':>10} {'SI_Ecol':>10}")
+    print(f"{'Scenario':<35} {'kappa':>8} {'SI_Econ':>10} {'SI_Emp':>10} {'SI_Edu':>10} {'SI_Ecosys':>10}")
     print("-" * 10)
     results = [result1, result2, result3, result4, result5, result6, result7]
     scenarios = [
@@ -507,8 +507,8 @@ if __name__ == "__main__":
         ('7. Uniform weights (null)', '1.0')
     ]
     for (name, kappa), result in zip(scenarios, results):
-        si_ecol = result.SI_Ecol[-1] if result.include_ecology else 0.0
-        print(f"{name:<35} {kappa:>8} {result.SI_Econ[-1]:>10.2f} {result.SI_Emp[-1]:>10.2f} {result.SI_Edu[-1]:>10.2f} {si_ecol:>10.2f}")
+        si_ecosys = result.SI_Ecosys[-1] if result.include_ecosystem else 0.0
+        print(f"{name:<35} {kappa:>8} {result.SI_Econ[-1]:>10.2f} {result.SI_Emp[-1]:>10.2f} {result.SI_Edu[-1]:>10.2f} {si_ecosys:>10.2f}")
     print("-" * 10)
     print(f"{'Target':<35} {'--':>8} {'100.00':>10} {'100.00':>10} {'100.00':>10} {'100.00':>10}")
     print("=" * 10)
@@ -517,11 +517,11 @@ if __name__ == "__main__":
     print("=" * 10)
     print("Summary - Apertures")
     print("=" * 10)
-    print(f"{'Scenario':<35} {'kappa':>8} {'A_Econ':>10} {'A_Emp':>10} {'A_Edu':>10} {'A_Ecol':>10}")
+    print(f"{'Scenario':<35} {'kappa':>8} {'A_Econ':>10} {'A_Emp':>10} {'A_Edu':>10} {'A_Ecosys':>10}")
     print("-" * 10)
     for (name, kappa), result in zip(scenarios, results):
-        a_ecol = result.A_Ecol[-1] if result.include_ecology else 0.0
-        print(f"{name:<35} {kappa:>8} {result.A_Econ[-1]:>10.4f} {result.A_Emp[-1]:>10.4f} {result.A_Edu[-1]:>10.4f} {a_ecol:>10.4f}")
+        a_ecosys = result.A_Ecosys[-1] if result.include_ecosystem else 0.0
+        print(f"{name:<35} {kappa:>8} {result.A_Econ[-1]:>10.4f} {result.A_Emp[-1]:>10.4f} {result.A_Edu[-1]:>10.4f} {a_ecosys:>10.4f}")
     print("-" * 10)
     print(f"{'Target A*':<35} {'--':>8} {A_STAR:>10.4f} {A_STAR:>10.4f} {A_STAR:>10.4f} {A_STAR:>10.4f}")
     print("=" * 10)
@@ -533,7 +533,7 @@ if __name__ == "__main__":
     print(f"{'Scenario':<35} {'kappa':>8} {'GTD':>10} {'IVD':>10} {'IAD':>10} {'IID':>10}")
     print("-" * 10)
     for (name, kappa), result in zip(scenarios, results):
-        if result.include_ecology:
+        if result.include_ecosystem:
             print(f"{name:<35} {kappa:>8} {result.GTD[-1]:>10.4f} {result.IVD[-1]:>10.4f} {result.IAD[-1]:>10.4f} {result.IID[-1]:>10.4f}")
         else:
             print(f"{name:<35} {kappa:>8} {'--':>10} {'--':>10} {'--':>10} {'--':>10}")
@@ -581,40 +581,40 @@ if __name__ == "__main__":
     print("=" * 10)
     print("Summary - V_stage by Domain")
     print("=" * 10)
-    print(f"{'Scenario':<35} {'kappa':>8} {'Econ':>8} {'Emp':>8} {'Edu':>8} {'Ecol':>8}")
+    print(f"{'Scenario':<35} {'kappa':>8} {'Econ':>8} {'Emp':>8} {'Edu':>8} {'Ecosys':>8}")
     print("-" * 10)
     for (name, kappa), result in zip(scenarios, results):
         vg_econ = result.V_grad_Econ[-1]
         vg_emp = result.V_grad_Emp[-1]
         vg_edu = result.V_grad_Edu[-1]
-        vg_ecol = result.V_grad_Ecol[-1] if result.include_ecology else 0.0
+        vg_ecosys = result.V_grad_Ecosys[-1] if result.include_ecosystem else 0.0
         print(f"{name:<35} {kappa:>8} {vg_econ:>8.3f} {vg_emp:>8.3f} "
-              f"{vg_edu:>8.3f} {vg_ecol:>8.3f}")
+              f"{vg_edu:>8.3f} {vg_ecosys:>8.3f}")
     print("-" * 10)
     print()
     
     print("=" * 10)
     print("Summary - V_apert by Domain")
     print("=" * 10)
-    print(f"{'Scenario':<35} {'kappa':>8} {'Econ':>8} {'Emp':>8} {'Edu':>8} {'Ecol':>8}")
+    print(f"{'Scenario':<35} {'kappa':>8} {'Econ':>8} {'Emp':>8} {'Edu':>8} {'Ecosys':>8}")
     print("-" * 10)
     for (name, kappa), result in zip(scenarios, results):
         vc_econ = result.V_cycle_Econ[-1]
         vc_emp = result.V_cycle_Emp[-1]
         vc_edu = result.V_cycle_Edu[-1]
-        vc_ecol = result.V_cycle_Ecol[-1] if result.include_ecology else 0.0
+        vc_ecosys = result.V_cycle_Ecosys[-1] if result.include_ecosystem else 0.0
         print(f"{name:<35} {kappa:>8} {vc_econ:>8.6f} {vc_emp:>8.6f} "
-              f"{vc_edu:>8.6f} {vc_ecol:>8.6f}")
+              f"{vc_edu:>8.6f} {vc_ecosys:>8.6f}")
     print("-" * 10)
     print()
     
     print("=" * 10)
-    print("Summary - Ecology Components (BU Vertex)")
+    print("Summary - Ecosystem Components (BU Vertex)")
     print("=" * 10)
     print(f"{'Scenario':<35} {'kappa':>8} {'E_gov':>10} {'E_info':>10} {'E_inf':>10} {'E_intel':>10}")
     print("-" * 10)
     for (name, kappa), result in zip(scenarios, results):
-        if result.include_ecology:
+        if result.include_ecosystem:
             print(f"{name:<35} {kappa:>8} "
                   f"{result.E_gov[-1]:>10.4f} {result.E_info[-1]:>10.4f} "
                   f"{result.E_inf[-1]:>10.4f} {result.E_intel[-1]:>10.4f}")
@@ -624,11 +624,11 @@ if __name__ == "__main__":
     print("-" * 10)
     print()
     
-    print("Note: SI_Ecol measures structural coherence (dominated by canonical memory).")
+    print("Note: SI_Ecosys measures structural coherence (dominated by canonical memory).")
     print("      Displacement measures: GTD=Governance Traceability, IVD=Information Variety,")
     print("      IAD=Inference Accountability Displacement, IID=Intelligence Integrity Displacement.")
     print("      V_CGM = total Lyapunov potential, V_stage = stage-profile displacement,")
     print("      V_apert = aperture deviation sum.")
     print("      Stage profiles show internal domain configuration (CS, UNA, ONA, BU stages).")
-    print("      Ecology components show BU-vertex stage balance from BU dual combination.")
+    print("      Ecosystem components show BU-vertex stage balance from BU dual combination.")
     print("=" * 10)

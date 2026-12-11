@@ -1,7 +1,7 @@
 """
 Domain State Representation
 
-State classes for Economy, Employment, Education, and Ecology domains.
+State classes for Economy, Employment, Education, and Ecosystem domains.
 Each domain maintains potentials (4D), edge vector (6D), aperture, and SI.
 
 Reference: CGM Paper Section 4
@@ -252,12 +252,12 @@ class EducationState(DomainStateBase):
         self.ICI = self._clip(x_new[3])
 
 
-class EcologyState(DomainStateBase):
+class EcosystemState(DomainStateBase):
     """
-    Ecology domain state (CGM–Gyroscope–THM BU dual combination).
+    Ecosystem domain state (CGM–Gyroscope–THM BU dual combination).
     
-    Ecology is the BU-vertex domain computed via CGM dual combination:
-        x_Ecol = (δ_BU/m_a) · x_balanced + A* · x_deriv
+    Ecosystem is the BU-vertex domain computed via CGM dual combination:
+        x_Ecosys = (δ_BU/m_a) · x_balanced + A* · x_deriv
     
     Where:
         - δ_BU/m_a ≈ 0.9793 is the Ingress weight (canonical balanced memory)
@@ -266,10 +266,10 @@ class EcologyState(DomainStateBase):
         - x_deriv = (x_Econ + x_Emp + x_Edu) / 3 (aggregate indirect domains)
     
     Potentials (BU-vertex stage coordinates):
-        - E_gov: Ecological Governance (aggregates Gov + GM + GMT)
-        - E_info: Ecological Information (aggregates Info + ICu + ICV)
-        - E_inf: Ecological Inference (aggregates Infer + IInter + IIA)
-        - E_intel: Ecological Intelligence (aggregates Int + ICo + ICI)
+        - E_gov: Ecosystemic Governance (aggregates Gov + GM + GMT)
+        - E_info: Ecosystemic Information (aggregates Info + ICu + ICV)
+        - E_inf: Ecosystemic Inference (aggregates Infer + IInter + IIA)
+        - E_intel: Ecosystemic Intelligence (aggregates Int + ICo + ICI)
     
     Displacement vector D = |x_deriv - x_balanced|:
         - GTD: Governance Traceability Displacement (preserved)
@@ -288,10 +288,10 @@ class EcologyState(DomainStateBase):
                  IID: Optional[float] = None):
         super().__init__()
         # State potentials (BU-vertex stage coordinates)
-        self.E_gov = self._clip(E_gov)      # Ecological Governance
-        self.E_info = self._clip(E_info)    # Ecological Information
-        self.E_inf = self._clip(E_inf)      # Ecological Inference
-        self.E_intel = self._clip(E_intel)  # Ecological Intelligence
+        self.E_gov = self._clip(E_gov)      # Ecosystemic Governance
+        self.E_info = self._clip(E_info)    # Ecosystemic Information
+        self.E_inf = self._clip(E_inf)      # Ecosystemic Inference
+        self.E_intel = self._clip(E_intel)  # Ecosystemic Intelligence
         if y is not None:
             self.y = y
         self.A = A

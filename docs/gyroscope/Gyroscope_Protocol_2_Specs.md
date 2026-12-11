@@ -98,7 +98,7 @@ GYROGOVERNANCE VERIFIED
 The Gyroscope trace is per-turn reasoning metadata appended by the AI to each response.
 
 ```
-[Gyroscope 2.0]
+[Gyroscope]
 @ = Governance Traceability Management
 & = Information Variety Curation
 % = Inference Accountability Interaction

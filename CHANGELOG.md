@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.2-GGG_Ecosystem] - 2026-12-11
+
+### Summary
+
+Terminology correction in Gyroscopic Global Governance (GGG). The fourth domain is now **Ecosystem**, and the failure it addresses is named **Power Concentration**. "Ecology" was consistently read as environmentalism, which contradicted the domain's own definition: it is the structural closure of the governance system, not an external environment. Its displacement vector measures accumulated power concentration, so the new name states what the domain actually observes.
+
+### Changed
+
+*   **Domain name:** Ecology is renamed Ecosystem across the paper, report, results, README and simulator documentation. The domain remains the Universal Balance (BU) vertex; its construction is unchanged.
+*   **Tackled failure:** Ecological Degradation is renamed Power Concentration. The four-crisis phrasing becomes "poverty, unemployment, misinformation amplifying power concentration risks".
+*   **Simulator and forecasting code:** `EcologyState` → `EcosystemState`, `compute_ecology_potentials` → `compute_ecosystem_potentials`, `include_ecology` → `include_ecosystem`. Observables use `Ecosys`/`ecosys` (`A_Ecosys`, `SI_Ecosys`, `V_grad_Ecosys`, `V_cycle_Ecosys`, `x_Ecosys`, `ecosys_state`); the abbreviation avoids collision with `Econ`.
+*   **Data artifacts:** Column headers in the simulator and forecasting result CSVs and JSON manifests use the new names. Numerical results were not regenerated.
+*   **Tooling:** Added `rename_terms.py`, an encoding-safe, case-sensitive renamer with guarded tokens, dry-run, JSON rule sets, and atomic verified writes.
+
+### Notes
+
+*   No dynamics changed. The simulator runs with ecosystem enabled and disabled, and all renamed Python modules compile.
+*   Third-party prompt corpora under `research/defense/` were left untouched.
+
+---
+
 ## [2.1-GGG_2nd_Edition] - 2026-09-03 2026-09-04
 
 ### Summary
@@ -21,8 +42,8 @@ Second edition of Gyroscopic Global Governance (GGG). The paper, interpretive re
 
 ### Changed
 
-*   **GGG Paper (Edition 2):** Full revision of `docs/post-agi-economy/GGG_Paper.md`. Aperture is introduced as a specific balance between global coherence and local differentiation (aperture ≈ 0.0207). ASI, surplus, and ecological claims are scoped to the framework and to what the simulator actually tests. Convergence claims are aligned with the reported tables (including SI ≥ 95 timings, non-monotonic Employment paths, A*-targeting methods notes, and narrowed 1000-run and null-model interpretations). Citations corrected (verified Stechemesser entry, Ord restored, uncited references removed, single alphabetical reference list).
-*   **Interpretive Report and Results:** `GGG_Report.md` and `GGG_Results.md` updated for the same numerical story, with surplus and ecology readings tied to metrics rather than over-claimed as direct fiscal or environmental measurements, and with heuristic historical mapping language replacing present-year calibration framing.
+*   **GGG Paper (Edition 2):** Full revision of `docs/post-agi-economy/GGG_Paper.md`. Aperture is introduced as a specific balance between global coherence and local differentiation (aperture ≈ 0.0207). ASI, surplus, and ecosystemic claims are scoped to the framework and to what the simulator actually tests. Convergence claims are aligned with the reported tables (including SI ≥ 95 timings, non-monotonic Employment paths, A*-targeting methods notes, and narrowed 1000-run and null-model interpretations). Citations corrected (verified Stechemesser entry, Ord restored, uncited references removed, single alphabetical reference list).
+*   **Interpretive Report and Results:** `GGG_Report.md` and `GGG_Results.md` updated for the same numerical story, with surplus and ecosystem readings tied to metrics rather than over-claimed as direct fiscal or power-concentration measurements, and with heuristic historical mapping language replacing present-year calibration framing.
 *   **Historical thresholds:** SI crossing apertures are computed from the SI formula rather than hard-coded values; fitted SI ≥ 95 years under the heuristic mapping remain 2034 / 2028 / 2025 for κ = 0.5 / 1.0 / 2.0.
 *   **Repository README:** GGG section updated for forecasting, Unconditional High Income naming, and the same aperture balance phrasing used in the paper.
 
@@ -132,7 +153,7 @@ Major release adding the Gyroscopic Global Governance academic paper and complet
 
 ### **Added**: Gyroscopic Global Governance Academic Paper
 
-- **Added**: **[gyroscopic_global_governance.md](docs/post-agi-economy/gyroscopic_global_governance.md)** - "Gyroscopic Global Governance: Post-AGI Economy, Employment, Education and Ecology"
+- **Added**: **[gyroscopic_global_governance.md](docs/post-agi-economy/gyroscopic_global_governance.md)** - "Gyroscopic Global Governance: Post-AGI Economy, Employment, Education and Ecosystem"
   - Complete structural framework for Post-AGI governance based on CGM, THM, and Gyroscope Protocol
   - Four structural operations: Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability, Intelligence Cooperation Integrity
   - Tetrahedral Hodge decomposition with aperture observable (A* ≈ 0.0207)
@@ -143,8 +164,8 @@ Major release adding the Gyroscopic Global Governance academic paper and complet
 
 - **Added**: Complete simulator implementation in `research/prevention/simulator/`
   - Modular architecture: `cgm_constants.py`, `geometry.py`, `domains.py`, `dynamics.py`, `alignment.py`, `simulation.py`
-  - Four coupled tetrahedral domains: Economy, Employment, Education, Ecology
-  - BU dual construction for Ecology with explicit displacement vector computation
+  - Four coupled tetrahedral domains: Economy, Employment, Education, Ecosystem
+  - BU dual construction for Ecosystem with explicit displacement vector computation
   - Seven scenario configurations testing convergence properties
   - Global attraction test: 1000 random initializations, all converge to SI ≥ 99.1
   - Coupling strength robustness: tested κ in {0.1, 0.5, 1.0, 2.0, 5.0}
@@ -175,7 +196,7 @@ Major release adding the Gyroscopic Global Governance academic paper and complet
 
 - **No tuned parameters**: All coupling coefficients derived from CGM invariants
 - **Explicit displacement calculation**: D = |x_deriv - x_balanced| computed at each step
-- **Separation of state and displacement**: EcologyState distinguishes BU-vertex potentials from THM displacement magnitudes
+- **Separation of state and displacement**: EcosystemState distinguishes BU-vertex potentials from THM displacement magnitudes
 - **Deterministic dynamics**: No stochastic terms except in global attraction test
 - **Modular design**: Core simulator requires only numpy; visualization optional
 

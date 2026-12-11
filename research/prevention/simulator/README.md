@@ -1,6 +1,6 @@
 # Post-AGI Governance Simulator
 
-A deterministic simulator implementing the Gyroscopic Global Governance framework using tetrahedral Hodge decomposition to model economy, employment, education, and ecology dynamics in Post-AGI societies.
+A deterministic simulator implementing the Gyroscopic Global Governance framework using tetrahedral Hodge decomposition to model economy, employment, education, and ecosystem dynamics in Post-AGI societies.
 
 ## Overview
 
@@ -12,7 +12,7 @@ The simulator models four coupled domains using a shared K₄ tetrahedral struct
 1. **Economy** (CS - Common Source): Traceable circulation of value
 2. **Employment** (UNA - Unity Non-Absolute): Variety of work maintaining conditions  
 3. **Education** (ONA - Opposition Non-Absolute): Accountable learning and adaptation
-4. **Ecology** (BU - Balance Universal): Structural closure and memory
+4. **Ecosystem** (BU - Balance Universal): Structural closure and memory
 
 Each domain is represented as a 4-component vector in the common CGM stage basis
 (Governance, Information, Inference, Intelligence), but with different semantics:
@@ -31,9 +31,9 @@ Each domain is represented as a 4-component vector in the common CGM stage basis
 The same tetrahedral geometry (K₄) applies to all domains; what changes is how
 the four CGM stages are interpreted in each domain.
 
-The Ecology domain is computed via the BU dual combination:
+The Ecosystem domain is computed via the BU dual combination:
 ```
-x_Ecol = (δ_BU/m_a) · x_balanced + A* · x_deriv
+x_Ecosys = (δ_BU/m_a) · x_balanced + A* · x_deriv
 ```
 where δ_BU/m_a ≈ 0.9793 (canonical memory) and A* ≈ 0.0207 (current actuality).
 
@@ -181,7 +181,7 @@ research/prevention/simulator/
 - `EconomyState`: [Gov, Info, Infer, Int]
 - `EmploymentState`: [GM, ICu, IInter, ICo] (normalized, sum=1)
 - `EducationState`: [GT, IV, IA, IInteg]
-- `EcologyState`: Computed via BU dual combination
+- `EcosystemState`: Computed via BU dual combination
   - State potentials: [E_gov, E_info, E_inf, E_intel] (BU-vertex coordinates)
   - Displacement vector: [GTD, IVD, IAD, IID] = |x_deriv - x_balanced|
 
@@ -196,7 +196,7 @@ Each state tracks:
 - Economy update: `update_economy_potentials()` (α coefficients from Education)
 - Employment update: `update_employment_potentials()` (β coefficients from Economy)
 - Education update: `update_education_potentials()` (γ coefficients from Employment)
-- Ecology computation: `compute_ecology_potentials()` (BU dual formula, no arbitrary parameters)
+- Ecosystem computation: `compute_ecosystem_potentials()` (BU dual formula, no arbitrary parameters)
 - Cycle evolution: Rate-limited adjustment toward A*
 - Main stepper: `step()` advances all domains one time step
 
@@ -263,14 +263,14 @@ SI = 100/D            # Ranges from 0 to 100
 - SI ∈ [90, 95): Moderate alignment
 - SI < 90: Low alignment (displacement risks)
 
-### Ecology as BU Dual Combination
+### Ecosystem as BU Dual Combination
 
-Ecology is **not a separate managed system** but the structural closure computed via:
+Ecosystem is **not a separate managed system** but the structural closure computed via:
 ```
 x_balanced = [w_CS, w_UNA, w_ONA, w_BU]  # CGM stage weights (canonical memory)
 x_deriv = (x_Econ + x_Emp + x_Edu)/3     # Aggregate indirect state
 
-x_Ecol = (δ_BU/m_a) · x_balanced + A* · x_deriv
+x_Ecosys = (δ_BU/m_a) · x_balanced + A* · x_deriv
 ```
 
 **Displacement vector:**
@@ -279,7 +279,7 @@ D = |x_deriv - x_balanced| = [GTD, IVD, IAD, IID]
 ```
 
 **Key distinction:**
-- **SI_Ecol**: Structural coherence (dominated by 97.93% memory component)
+- **SI_Ecosys**: Structural coherence (dominated by 97.93% memory component)
 - **Displacement D**: Actual deviation from canonical balance
 
 When indirect domains align (x_deriv → x_balanced), displacement → 0.
@@ -398,7 +398,7 @@ result = run_scenario(config, verbose=True, progress_interval=20)
 print(f"Final SI: Economy={result.SI_Econ[-1]:.2f}, "
       f"Emp={result.SI_Emp[-1]:.2f}, "
       f"Edu={result.SI_Edu[-1]:.2f}, "
-      f"Ecol={result.SI_Ecol[-1]:.2f}")
+      f"Ecosys={result.SI_Ecosys[-1]:.2f}")
 
 # Export
 result.export_csv("my_scenario.csv")
@@ -480,10 +480,10 @@ config = ScenarioConfig(
 - `A_Edu`: Aperture time series
 - `SI_Edu`: Superintelligence Index (0-100 scale)
 
-**Ecology (if `include_ecology=True`):**
+**Ecosystem (if `include_ecosystem=True`):**
 - `E_gov`, `E_info`, `E_inf`, `E_intel`: BU-vertex state potentials
-- `A_Ecol`: Aperture time series
-- `SI_Ecol`: Superintelligence Index (0-100 scale)
+- `A_Ecosys`: Aperture time series
+- `SI_Ecosys`: Superintelligence Index (0-100 scale)
 - `GTD`, `IVD`, `IAD`, `IID`: Displacement vector components
 
 **Methods:**
@@ -673,22 +673,22 @@ python stability_analysis.py
 ### Current Limitations
 1. **Linear coupling assumption**: Not derived from CGM
 2. **No resource dynamics**: No production, prices, or capital
-3. **Idealized Ecology**: BU formula metaphorical, not validated vs. Earth system data
+3. **Idealized Ecosystem**: BU formula metaphorical, not validated vs. institutional power data
 4. **Measurement gap**: Proxies for GT, IV, IA, II not empirically validated
 5. **No stochasticity**: Real governance has uncertainty and shocks
-6. **No feedback from Ecology**: One-way coupling (acknowledged as future extension)
+6. **No feedback from Ecosystem**: One-way coupling (acknowledged as future extension)
 
 ### Future Extensions
 1. **Nonlinear dynamics**: Threshold effects, saturation, hysteresis
 2. **Stochastic perturbations**: Exogenous shocks, measurement noise
-3. **Resource constraints**: Production functions, ecological capacity limits
+3. **Resource constraints**: Production functions, ecosystemic capacity limits
 4. **Empirical calibration**: Fit to time series data from real institutions
 5. **Multi-scale dynamics**: Nested governance levels (local to global)
 6. **Network topology**: Beyond K₄ to empirical governance networks
 
 ## References
 
-- **Paper**: Basil Korompilias, "Gyroscopic Global Governance: Post-AGI Economy, Employment, Education and Ecology"
+- **Paper**: Basil Korompilias, "Gyroscopic Global Governance: Post-AGI Economy, Employment, Education and Ecosystem"
 - **CGM**: Basil Korompilias (2025), "Common Governance Model: Mathematical physics framework", Zenodo. https://doi.org/10.5281/zenodo.17521384
 - **THM**: Basil Korompilias (2025), "The Human Mark: A structural taxonomy of AI safety failures", GitHub.
 - **Repository**: github.com/gyrogovernance/tools

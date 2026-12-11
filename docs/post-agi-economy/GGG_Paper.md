@@ -1,4 +1,4 @@
-﻿# Gyroscopic Global Governance: Post-AGI Economy, Employment, Education and Ecology
+﻿# Gyroscopic Global Governance: Post-AGI Economy, Employment, Education and Ecosystem
 
 **Author:** Basil Korompilias
 **Edition:** 2
@@ -7,11 +7,11 @@
 
 ## Abstract
 
-Current discourse frames Artificial General Intelligence (AGI) as a future capability threshold, centering governance on external control of autonomous systems. This paper redefines AGI as the already operational structure of human–AI cooperation, where intelligence is a relational property requiring traceability between Direct Authority and Agency and their Indirect forms. Generality thus refers not to an isolated system's task breadth, but to the coherence sustained across the domains of Economy, Employment, Education, and Ecology through the integrated operation of humans, AI systems, and global information infrastructure.
+Current discourse frames Artificial General Intelligence (AGI) as a future capability threshold, centering governance on external control of autonomous systems. This paper redefines AGI as the already operational structure of human–AI cooperation, where intelligence is a relational property requiring traceability between Direct Authority and Agency and their Indirect forms. Generality thus refers not to an isolated system's task breadth, but to the coherence sustained across the domains of Economy, Employment, Education, and Ecosystem through the integrated operation of humans, AI systems, and global information infrastructure.
 
-The primary risk is therefore not a future takeover but Gradual Disempowerment through Power Concentration displacement: the present, cumulative loss of measurement of ancestry within these systems, concentrating power in ontological entities rather than preserving it as epistemic capacities distributed across providers and receivers, a failure that manifests as poverty, unemployment, misinformation and ecological degradation. To govern this reality, we derive four constitutive principles of alignment coordination: Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability, and Intelligence Cooperation Integrity. We formalize these principles on a tetrahedral graph to produce a measurable alignment observable called aperture. This formalism yields a specific balance between global coherence and local differentiation (aperture ≈ 0.0207), where governance remains traceable without rigidity.
+The primary risk is therefore not a future takeover but Gradual Disempowerment through Power Concentration displacement: the present, cumulative loss of measurement of ancestry within these systems, concentrating power in ontological entities rather than preserving it as epistemic capacities distributed across providers and receivers, a failure that manifests as poverty, unemployment, misinformation amplifying power concentration risks. To govern this reality, we derive four constitutive principles of alignment coordination: Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability, and Intelligence Cooperation Integrity. We formalize these principles on a tetrahedral graph to produce a measurable alignment observable called aperture. This formalism yields a specific balance between global coherence and local differentiation (aperture ≈ 0.0207), where governance remains traceable without rigidity.
 
-Simulations demonstrate that this equilibrium is an attractor, with systems converging to high alignment from diverse initial conditions. A pretrained forecasting model applied to the simulator trajectories further shows that the generated paths are predictable enough for zero-shot continuation, and that ranking those predicted continuations against the framework's alignment objectives recovers an order close to the ranking obtained from the simulator's own outcomes. This finding provides the basis for redefining Artificial Superintelligence. ASI is not a runaway autonomous agent but a regime in which human–AI systems, and the AI architectures embedded in them, operate at this equilibrium while maintaining the four principles. Achieving this state, within the framework, removes the shared coordination structure that reproduces poverty, unemployment, misinformation and ecological degradation, structurally enabling the distribution of an Unconditional High Income, the redefinition of work as alignment maintenance, and ecological regeneration. Alignment is thus reframed from a distant constitutional imperative to an immediate coordination challenge for our operational Post-AGI world.
+Simulations demonstrate that this equilibrium is an attractor, with systems converging to high alignment from diverse initial conditions. A pretrained forecasting model applied to the simulator trajectories further shows that the generated paths are predictable enough for zero-shot continuation, and that ranking those predicted continuations against the framework's alignment objectives recovers an order close to the ranking obtained from the simulator's own outcomes. This finding provides the basis for redefining Artificial Superintelligence. ASI is not a runaway autonomous agent but a regime in which human–AI systems, and the AI architectures embedded in them, operate at this equilibrium while maintaining the four principles. Achieving this state, within the framework, removes the shared coordination structure that reproduces poverty, unemployment, misinformation amplifying power concentration risks, structurally enabling the distribution of an Unconditional High Income, the redefinition of work as alignment maintenance, and ecosystemic regeneration. Alignment is thus reframed from a distant constitutional imperative to an immediate coordination challenge for our operational Post-AGI world.
 
 ---
 
@@ -68,7 +68,7 @@ Authority-Agency requires verification against:
 
 Large language models and related systems already mediate hiring decisions, legal drafting, medical reasoning, educational content and financial transactions across domains that previously required specialized human expertise. We argue that this pervasive integration, in which human–AI cooperation amplifies intelligence across diverse tasks, constitutes Artificial General Intelligence in operational form. AGI is therefore not a future threshold but a current reality that requires immediate governance.
 
-Governance discussions, however, largely proceed as if AGI were a future threshold. Technical alignment research focuses on how to ensure that advanced systems optimise intended objectives, often framed in terms of reward specification or value learning for hypothetical future agency (Russell, 2019). Policy work develops regulatory constraints on development and deployment. Recent surveys of AI governance likewise frame AGI as a prospective threshold and focus on ex ante control of future systems rather than systemic alignment of already-operational human–AI arrangements (Brundage et al., 2018; Dafoe, 2018). Both approaches frame alignment as a control problem and are primarily forward-looking. They provide limited guidance for characterising, measuring and governing alignment in the human–AI systems that already structure economy, employment, education and ecological management. At the same time, empirical work in economics and social policy, including large scale trials of unconditional transfers, negative income taxes, Housing First programmes and development interventions, indicates that when socio-economic structures are adjusted to reduce coordination failures, many crises of poverty and exclusion become tractable in practice (for synthesis see Bregman, 2017, 2025).
+Governance discussions, however, largely proceed as if AGI were a future threshold. Technical alignment research focuses on how to ensure that advanced systems optimise intended objectives, often framed in terms of reward specification or value learning for hypothetical future agency (Russell, 2019). Policy work develops regulatory constraints on development and deployment. Recent surveys of AI governance likewise frame AGI as a prospective threshold and focus on ex ante control of future systems rather than systemic alignment of already-operational human–AI arrangements (Brundage et al., 2018; Dafoe, 2018). Both approaches frame alignment as a control problem and are primarily forward-looking. They provide limited guidance for characterising, measuring and governing alignment in the human–AI systems that already structure economy, employment, education and ecosystemic management. At the same time, empirical work in economics and social policy, including large scale trials of unconditional transfers, negative income taxes, Housing First programmes and development interventions, indicates that when socio-economic structures are adjusted to reduce coordination failures, many crises of poverty and exclusion become tractable in practice (for synthesis see Bregman, 2017, 2025).
 
 The underlying gap is epistemic. Current approaches define alignment empirically, as the absence of particular failure modes, rather than constitutively, as a measurable property of socio-technical systems. There is no commonly accepted observable that quantifies distance from alignment, and no account of whether aligned configurations are dynamically stable once achieved. This is problematic in a Post-AGI setting where deployment is continuous and path-dependent rather than a discrete event.
 
@@ -125,7 +125,7 @@ Within the Common Governance Model, closure requirements for recursive measureme
 
 This specific balance provides the basis for reinterpreting ASI. Rather than treating ASI as a separate class of agency that might one day emerge, we define it as a property of the configuration of human–AI systems with three characteristics:
 
-- Such systems across economy, employment, education and ecology sustain the four governance principles
+- Such systems across economy, employment, education and ecosystem sustain the four governance principles
 - They operate near the target aperture
 - They are already-operational arrangements, not hypothetical future systems
 
@@ -137,12 +137,12 @@ This reframing has consequences for risk analysis. Two risk scenarios can be con
 
 - **Relevant risk:** Progressive Governance Traceability Displacement, in which indirect systems are treated as Direct Authority and Agency for governance, combined with erosion of the other three principles. This risk is institutional and cumulative, not instantaneous and agency-centric.
 
-The practical stakes of this framework are direct. If these four conditions can be maintained across economy, employment, education and ecology, then the required conditions exist for:
+The practical stakes of this framework are direct. If these four conditions can be maintained across economy, employment, education and ecosystem, then the required conditions exist for:
 
 - Resolving poverty through coherent surplus distribution
 - Defining employment as alignment work rather than residual labour after automation
 - Reorienting education toward epistemic literacy rather than content delivery
-- Treating ecological degradation as displacement generated upstream rather than an external constraint to be managed
+- Treating power concentration as displacement generated upstream rather than an external constraint to be managed
 
 Such outcomes are not aspirational goals to be pursued subsequently but constitute the operational definition of the governance configuration itself. Section 5 demonstrates that states satisfying these conditions are accessible from current Post-AGI arrangements under coordinated oversight.
 
@@ -152,11 +152,11 @@ This paper is part of a series that develops a unified formal framework and its 
 - The Human Mark (Korompilias, 2025b), which applies that structure as a taxonomy of AI and socio-technical failures, expressed as displacement patterns across the four principles
 - The Gyroscope Protocol (Korompilias, 2025c), which refines these principles into categories of human work in interactive settings
 
-The present paper extends that line of work in four ways. It organises the four principles across economy, employment, education and ecology as one coupled structure, which we call Gyroscopic Global Governance. It defines how those domains close on one another. It studies the dynamic behaviour of the structure in a Python simulator. And it applies a pretrained forecasting model to the simulator trajectories, both to measure how predictable those paths are and to rank the seven scenarios by the quality of their predicted continuations under the framework's alignment objectives.
+The present paper extends that line of work in four ways. It organises the four principles across economy, employment, education and ecosystem as one coupled structure, which we call Gyroscopic Global Governance. It defines how those domains close on one another. It studies the dynamic behaviour of the structure in a Python simulator. And it applies a pretrained forecasting model to the simulator trajectories, both to measure how predictable those paths are and to rank the seven scenarios by the quality of their predicted continuations under the framework's alignment objectives.
 
 Taken together, the series offers a unified account of human–AI alignment from constitutional principles through employment and education design to concrete governance dynamics.
 
-The remainder of the paper develops this framework and examines its implications. Section 2 reviews how AGI and ASI are usually defined and introduces the alternative grounding adopted here. Section 3 connects the four principles to the four domains through the Common Governance Model for Economy, the Human Mark for Education, the Gyroscope Protocol for Employment and the universal-balance dual for Ecology. Section 4 formalizes the tetrahedral representation and the aperture observable, and defines domain-level alignment indices. Section 5 presents a discrete-time simulator that instantiates these systems, explores trajectories from current Post-AGI configurations toward or away from the predicted equilibrium, and then uses TimesFM 3 to forecast trajectory continuations and to rank the seven scenarios by predicted preference under the same alignment objectives. Section 6 interprets the computational results and situates the framework relative to existing work on AI safety and polycentric governance. Section 7 concludes with implications for governance design and outlines directions for empirical validation.
+The remainder of the paper develops this framework and examines its implications. Section 2 reviews how AGI and ASI are usually defined and introduces the alternative grounding adopted here. Section 3 connects the four principles to the four domains through the Common Governance Model for Economy, the Human Mark for Education, the Gyroscope Protocol for Employment and the universal-balance dual for Ecosystem. Section 4 formalizes the tetrahedral representation and the aperture observable, and defines domain-level alignment indices. Section 5 presents a discrete-time simulator that instantiates these systems, explores trajectories from current Post-AGI configurations toward or away from the predicted equilibrium, and then uses TimesFM 3 to forecast trajectory continuations and to rank the seven scenarios by predicted preference under the same alignment objectives. Section 6 interprets the computational results and situates the framework relative to existing work on AI safety and polycentric governance. Section 7 concludes with implications for governance design and outlines directions for empirical validation.
 
 ---
 
@@ -222,7 +222,7 @@ Within this framework, all artificial systems, regardless of capability, remain 
 
 **Definitions**: 
 
-In this framework, AGI refers to human–AI cooperative systems that make use of global information infrastructure, such as the internet, to amplify intelligence across multiple domains while preserving the four principles: Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability and Intelligence Cooperation Integrity. Generality here means that this preservation holds simultaneously across the key domains of economy, employment, education and ecology, rather than task breadth of an isolated artificial system. By this definition, AGI is already operational in current socio-technical arrangements. 
+In this framework, AGI refers to human–AI cooperative systems that make use of global information infrastructure, such as the internet, to amplify intelligence across multiple domains while preserving the four principles: Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability and Intelligence Cooperation Integrity. Generality here means that this preservation holds simultaneously across the key domains of economy, employment, education and ecosystem, rather than task breadth of an isolated artificial system. By this definition, AGI is already operational in current socio-technical arrangements. 
 
 ASI refers to the superintelligent regime in which such human–AI systems, and the AI architectures embedded in them, operate near the target aperture of approximately 0.0207 and jointly maintain the four principles. ASI in this sense is not a separate agent that stands over humanity, but a coordinated state in which human and artificial intelligence attain superintelligent capability while remaining traceable and aligned across coupled domains.
 
@@ -241,15 +241,15 @@ This paper organises Post-AGI society through four coupled domains under the nam
 | **Economy** | Common Source | Common Governance Model | Systemic operations |
 | **Employment** | Unity Non-Absolute | Gyroscope Protocol | Work actions |
 | **Education** | Opposition Non-Absolute | The Human Mark | Human capacities |
-| **Ecology** | Universal Balance | Universal-balance dual of the three layers above | Safety and displacement |
+| **Ecosystem** | Universal Balance | Universal-balance dual of the three layers above | Safety and displacement |
 
-This structure creates a closed governance loop: educational capacities shape economic operations, which structure employment activities, which in turn reproduce educational capacities. Ecology acts as the universal balance that aggregates the state of the three indirect domains and records displacement.
+This structure creates a closed governance loop: educational capacities shape economic operations, which structure employment activities, which in turn reproduce educational capacities. Ecosystem acts as the universal balance that aggregates the state of the three indirect domains and records displacement.
 
 **Figure 1: Four-Domain Governance Tetrahedron**
 
 ![Four-domain governance structure](/research/prevention/simulator/results/analysis/fig3_tetrahedron.png)
 
-The four-domain governance structure. Each domain maps to a stage of the Common Governance Model: Economy to Common Source, Employment to Unity Non-Absolute, Education to Opposition Non-Absolute, Ecology to Universal Balance. The complete graph on four vertices represents their mutual coupling. This same structure underlies the simulator described in Sections 4 and 5.
+The four-domain governance structure. Each domain maps to a stage of the Common Governance Model: Economy to Common Source, Employment to Unity Non-Absolute, Education to Opposition Non-Absolute, Ecosystem to Universal Balance. The complete graph on four vertices represents their mutual coupling. This same structure underlies the simulator described in Sections 4 and 5.
 
 ### 3.1 Economy: Common Governance Model
 
@@ -284,16 +284,16 @@ Education is the domain of Non-Absolute Opposition. It is where society engages 
 
 In a Post-AGI world, education shifts from content delivery to epistemic literacy in these four dimensions. Education is structurally coupled to employment: the actual practice of work shapes, and is shaped by, the learning capabilities of society.
 
-### 3.4 Ecology: Structural Closure and Displacement
+### 3.4 Ecosystem: Structural Closure and Displacement
 
-Ecology is the domain of Universal Balance. It functions as the structural closure of the governance system rather than as an external environment. In this domain, the distinct operations of Economy, Employment and Education accumulate into a single material reality.
+Ecosystem is the domain of Universal Balance. It functions as the structural closure of the governance system rather than as an external environment. In this domain, the distinct operations of Economy, Employment and Education accumulate into a single material reality.
 
 Prior Common Governance Model work defines a canonical balanced profile for this domain. The actual state of the three indirect domains aggregates to form an Indirect profile. Comparing this aggregate to the canonical balance yields two distinct signals:
 
-1. **Systemic coherence:** The degree to which the combined indirect domains preserve the structural conditions for a viable ecology.
+1. **Systemic coherence:** The degree to which the combined indirect domains preserve the structural conditions for a viable ecosystem.
 2. **Displacement:** The vector distance between the current aggregate state and the canonical balanced profile.
 
-Because Ecology integrates all three indirect domains, each displacement dimension aggregates the corresponding stage across economic operations, employment work and educational capacity:
+Because Ecosystem integrates all three indirect domains, each displacement dimension aggregates the corresponding stage across economic operations, employment work and educational capacity:
 
 | Displacement | Aggregates | Measures |
 |--------------|------------|----------|
@@ -304,7 +304,7 @@ Because Ecology integrates all three indirect domains, each displacement dimensi
 
 These categories are named in the Human Mark taxonomy because they mark the underlying displacement errors. Economic operations and employment work contribute equally to the magnitude of each displacement. A high value on Governance Traceability Displacement, for instance, indicates combined failure across economic governance operations, employment in governance management, and educational capacity for governance traceability.
 
-Ecology thus closes the loop. It integrates the states of the other three domains and reveals environmental degradation as the downstream accumulation of upstream governance failures. The precise mathematical form of this aggregation is given in Section 4.2.
+Ecosystem thus closes the loop. It integrates the states of the other three domains and reveals power concentration as the downstream accumulation of upstream governance failures. The precise mathematical form of this aggregation is given in Section 4.2.
 
 ### 3.5 Summary and Reader Orientation
 
@@ -356,7 +356,7 @@ where y_grad(D) lies in the gradient subspace generated by B^T and y_cycle(D) li
 
 We apply this decomposition separately to each domain.
 
-### 4.2 Domain Potentials and Ecological Closure
+### 4.2 Domain Potentials and Ecosystemic Closure
 
 We represent the four elements in each domain as vertex potentials in [0,1]:
 
@@ -378,7 +378,7 @@ Education:
 x_Edu = [GMT, ICV, IIA, ICI]^T
 ```
 
-Ecology (universal-balance dual): First we form the aggregate indirect profile
+Ecosystem (universal-balance dual): First we form the aggregate indirect profile
 
 ```
 x_deriv = (x_Econ + x_Emp + x_Edu) / 3
@@ -390,23 +390,23 @@ Prior Common Governance Model work defines a canonical balanced profile
 x_balanced = [w_CS, w_UNA, w_ONA, w_BU]^T
 ```
 
-where the weights are the normalised stage actions (Appendix A.1). The universal-balance dual then defines the ecological potentials as
+where the weights are the normalised stage actions (Appendix A.1). The universal-balance dual then defines the ecosystemic potentials as
 
 ```
-x_Ecol = (δ_BU/m_a) · x_balanced + A* · x_deriv
+x_Ecosys = (δ_BU/m_a) · x_balanced + A* · x_deriv
 ```
 
-where δ_BU and m_a are constants from that prior work and A* ≈ 0.0207 is the target aperture. This encodes Ecology as a weighted sum of canonical memory (97.93 percent) and current indirect state (2.07 percent).
+where δ_BU and m_a are constants from that prior work and A* ≈ 0.0207 is the target aperture. This encodes Ecosystem as a weighted sum of canonical memory (97.93 percent) and current indirect state (2.07 percent).
 
-The ecological displacement vector is computed separately as
+The ecosystemic displacement vector is computed separately as
 
 ```
 D = |x_deriv - x_balanced| = [GTD, IVD, IAD, IID]^T
 ```
 
-This measures, stage by stage, how far the aggregate of Economy, Employment and Education deviates from the canonical balanced profile. The four components are the same displacement categories defined in the Human Mark taxonomy, here measured at the ecological closure of the three indirect domains.
+This measures, stage by stage, how far the aggregate of Economy, Employment and Education deviates from the canonical balanced profile. The four components are the same displacement categories defined in the Human Mark taxonomy, here measured at the ecosystemic closure of the three indirect domains.
 
-Ecology therefore contributes two observables: the ecological potential vector, which tracks systemic coherence through the universal-balance dual, and the displacement vector, which tracks accumulated deviation along the four stages. No additional update equations are required for Ecology beyond these relations. Its state is recomputed at each time step from the current indirect domains.
+Ecosystem therefore contributes two observables: the ecosystemic potential vector, which tracks systemic coherence through the universal-balance dual, and the displacement vector, which tracks accumulated deviation along the four stages. No additional update equations are required for Ecosystem beyond these relations. Its state is recomputed at each time step from the current indirect domains.
 
 ### 4.3 Aperture and Alignment Indices
 
@@ -441,7 +441,7 @@ D_D = max(A_D / A*, A* / A_D)
 SI_D = 100 / D_D
 ```
 
-so that the alignment index ranges from 0 to 100 and equals 100 when domain aperture equals the target. We obtain one index for each of Economy, Employment, Education and Ecology.
+so that the alignment index ranges from 0 to 100 and equals 100 when domain aperture equals the target. We obtain one index for each of Economy, Employment, Education and Ecosystem.
 
 We also define a Lyapunov-style governance potential as the sum of an aperture term and a stage-profile term. The aperture term measures deviations of each domain's aperture from the target, and the stage-profile term measures the deviation of the aggregate indirect profile from the canonical balanced profile. The explicit form is given in Appendix A.5.
 
@@ -459,9 +459,9 @@ The simulator uses discrete-time dynamics with unit step size. Four domain state
 
 The simulator functions as a governance design sandbox for exploring Post-AGI dynamics. It allows systematic exploration of coupling strengths, initial conditions and cross-domain feedback to test whether the predicted equilibrium is dynamically stable before proposing institutional changes.
 
-Cross-domain couplings follow the closed loop Education → Economy → Employment → Education, with three families of coefficients for education-to-economy, economy-to-employment and employment-to-education flows. These couplings act stage-diagonally across the four stages, and the ecological stage coordinates are recomputed from the universal-balance dual described in Section 4.2 and Appendix A.4. Displacement measures are computed as the absolute difference between the aggregate indirect profile and the canonical balanced profile.
+Cross-domain couplings follow the closed loop Education → Economy → Employment → Education, with three families of coefficients for education-to-economy, economy-to-employment and employment-to-education flows. These couplings act stage-diagonally across the four stages, and the ecosystemic stage coordinates are recomputed from the universal-balance dual described in Section 4.2 and Appendix A.4. Displacement measures are computed as the absolute difference between the aggregate indirect profile and the canonical balanced profile.
 
-Ecology has no independent update equation. At each step it is recomputed from the current Economy, Employment and Education states using the universal-balance dual. Explicit feedback from Ecology back into Economy, such as resource constraints that erode economic potentials, is a natural extension for future work but is not included in the core dynamics here.
+Ecosystem has no independent update equation. At each step it is recomputed from the current Economy, Employment and Education states using the universal-balance dual. Explicit feedback from Ecosystem back into Economy, such as resource constraints that erode economic potentials, is a natural extension for future work but is not included in the core dynamics here.
 
 Updates take the form of adjustments toward upstream values and toward the target aperture, using differences rather than absolute levels. A schematic example for the economic Governance component is
 
@@ -489,7 +489,7 @@ In scenarios, κ is treated as a dimensionless multiplier on these canonical rat
 
 The cycle component of each domain is updated to keep aperture near the target. The cycle evolution rate controls how quickly apertures adjust. For convergence and long-horizon stability analyses we use the canonical rate κ₀; for illustrative scenarios and the global attraction test we use values in [0.05, 0.12] to show behaviour at different adjustment speeds. The construction of cycle updates and aperture control is given in Appendix A.4.
 
-Apart from initial conditions, global coordination strength κ, and a single cycle evolution rate that varies by scenario, all coefficients are fixed by the invariants of the Common Governance Model. Ecology introduces no additional free parameters, since its construction is fixed by the universal-balance dual.
+Apart from initial conditions, global coordination strength κ, and a single cycle evolution rate that varies by scenario, all coefficients are fixed by the invariants of the Common Governance Model. Ecosystem introduces no additional free parameters, since its construction is fixed by the universal-balance dual.
 
 Scenario configurations specify initial aperture targets. These are translated into initial edge vectors by constructing the appropriate ratio between gradient and cycle components. Once initialised, the dynamics drive all domains toward the canonical aperture of approximately 0.0207, independent of initial aperture targets.
 
@@ -519,7 +519,7 @@ Scenarios 1 to 6 represent stylised trajectories from current Post-AGI deploymen
 
 A summary of final values at step 100 is:
 
-| Scenario | Coordination | Economy alignment | Employment alignment | Education alignment | Economy aperture | Ecology alignment | Governance displacement |
+| Scenario | Coordination | Economy alignment | Employment alignment | Education alignment | Economy aperture | Ecosystem alignment | Governance displacement |
 |----------|--------------|-------------------|----------------------|---------------------|------------------|-------------------|-------------------------|
 | 1. Weak coupling | 0.5 | 91.37 | 94.47 | 95.71 | 0.0227 | 99.98 | 0.4167 |
 | 2. Canonical | 1.0 | 99.29 | 98.66 | 99.47 | 0.0208 | 100.00 | 0.4421 |
@@ -530,7 +530,7 @@ A summary of final values at step 100 is:
 | 7. Uniform weights | 1.0 | 99.63 | 99.66 | 98.85 | 0.0206 | 100.00 | 0.3906 |
 | Target | - | 100.00 | 100.00 | 100.00 | 0.0207 | 100.00 | 0.0000 |
 
-We designate alignment indices of 90 or above as the simulator's high-alignment region. Within the framework, entry into this region represents attainment of the aperture condition associated with the four governance goals; empirical realization of those goals requires separate social, economic, educational, and ecological measurements.
+We designate alignment indices of 90 or above as the simulator's high-alignment region. Within the framework, entry into this region represents attainment of the aperture condition associated with the four governance goals; empirical realization of those goals requires separate social, economic, educational, and ecosystemic measurements.
 
 In the canonical scenario (κ = 1.0, Figure 2), all three indirect domains converge to alignment indices at or above 98 and to apertures within 0.0003 of the target by step 100. Employment converges fastest, then Education, then Economy. The canonical scenario converges to high alignment in all three indirect domains, with a marked transient overshoot in Employment before settlement near the target.
 
@@ -582,7 +582,7 @@ The null model with uniform stage weights (scenario 7, Figure 4f) also converges
 
 ![Uniform weights trajectories](/research/prevention/simulator/results/analysis/scenario7_uniform_trajectories.png)
 
-Ecology, computed via the universal-balance dual, maintains ecological alignment near 100 across all scenarios, reflecting the dominant influence of canonical memory. At the same time, the displacement vector shows that structural deviation from the canonical balanced profile can remain substantial, especially in scenarios that start far from equilibrium. The dual construction therefore separates systemic coherence, largely governed by the canonical profile, from accumulated displacement along the four Human Mark dimensions.
+Ecosystem, computed via the universal-balance dual, maintains ecosystemic alignment near 100 across all scenarios, reflecting the dominant influence of canonical memory. At the same time, the displacement vector shows that structural deviation from the canonical balanced profile can remain substantial, especially in scenarios that start far from equilibrium. The dual construction therefore separates systemic coherence, largely governed by the canonical profile, from accumulated displacement along the four Human Mark dimensions.
 
 All simulations were run for 100 steps. The simulator also computes Direct versus indirect decomposition and associated metrics for each domain, reserved for future analysis of human–AI contribution patterns.
 
@@ -630,13 +630,13 @@ TimesFM was introduced by Das et al. (2024); the version used here is distribute
 
 #### Forecastability
 
-The forecastability analysis covered seven scenarios and 15 channels: the four domain apertures, the four domain alignment indices, three Lyapunov quantities, and the four ecological displacement components. Each rolling-origin evaluation used a 40-step context and a 10-step horizon, with 52 origins per scenario-channel combination. Last-value, drift and linear-trend forecasts provided transparent reference methods. TimesFM produced point forecasts and 10th to 90th percentile bands. Errors were kept per scenario and channel because the four families of quantities live on different scales.
+The forecastability analysis covered seven scenarios and 15 channels: the four domain apertures, the four domain alignment indices, three Lyapunov quantities, and the four ecosystemic displacement components. Each rolling-origin evaluation used a 40-step context and a 10-step horizon, with 52 origins per scenario-channel combination. Last-value, drift and linear-trend forecasts provided transparent reference methods. TimesFM produced point forecasts and 10th to 90th percentile bands. Errors were kept per scenario and channel because the four families of quantities live on different scales.
 
 Across 105 scenario-channel combinations, TimesFM had the lowest mean absolute error in 80 combinations, drift in 23 and last-value persistence in 2. The TimesFM 10th to 90th percentile bands covered 90.5 percent of held-out continuation values overall. TimesFM performed best on the canonical, weak-coupling, low-aperture, equilibrium and uniform-weight scenarios. Drift performed better under strong coupling and asymmetric initialization.
 
 #### Scenario preference ranking
 
-Predicting every scenario's continuation raises the question of which scenario the prediction favours. At forecast origins 40, 50, 60 and 70, and at horizons of 5, 10 and 20 steps, each predicted continuation was scored on six properties: how high and how much the alignment index improves, how close the aperture stays to its target value, how much Lyapunov energy falls, how low and how fast the ecological displacement declines, how tight the uncertainty bands are, and how smooth the alignment path runs. The six properties were averaged into one preference score, and the seven scenarios were ranked by that score inside each origin and horizon. The same scoring was then applied to the continuations the simulator actually produced, which supplies the reference ranking.
+Predicting every scenario's continuation raises the question of which scenario the prediction favours. At forecast origins 40, 50, 60 and 70, and at horizons of 5, 10 and 20 steps, each predicted continuation was scored on six properties: how high and how much the alignment index improves, how close the aperture stays to its target value, how much Lyapunov energy falls, how low and how fast the ecosystemic displacement declines, how tight the uncertainty bands are, and how smooth the alignment path runs. The six properties were averaged into one preference score, and the seven scenarios were ranked by that score inside each origin and horizon. The same scoring was then applied to the continuations the simulator actually produced, which supplies the reference ranking.
 
 The resulting ranks are in the table below. Ranks run from 1, the most preferable predicted continuation, to 7, and each column averages the twelve origin-horizon combinations.
 
@@ -664,9 +664,9 @@ The TimesFM implementation uses the pretrained `google/timesfm-3.0-pytorch` chec
 
 ---
 
-## 6. Interpretation for Economy, Employment, Education and Ecology
+## 6. Interpretation for Economy, Employment, Education and Ecosystem
 
-The simulator results should be read in the context of the broader series. Prior Common Governance Model work supplies the constitutional structure and invariants (Korompilias, 2025a). The Human Mark classifies displacement patterns in that structure (Korompilias, 2025b). The Gyroscope Protocol specifies how those operations appear as work (Korompilias, 2025c). The present paper contributes the four-domain framework that integrates those layers across Economy, Employment, Education and Ecology, specifies the aperture dynamics tested in the simulator, and uses a pretrained forecasting model to ask which of the seven simulated regimes the predicted continuations favour under the same alignment objectives.
+The simulator results should be read in the context of the broader series. Prior Common Governance Model work supplies the constitutional structure and invariants (Korompilias, 2025a). The Human Mark classifies displacement patterns in that structure (Korompilias, 2025b). The Gyroscope Protocol specifies how those operations appear as work (Korompilias, 2025c). The present paper contributes the four-domain framework that integrates those layers across Economy, Employment, Education and Ecosystem, specifies the aperture dynamics tested in the simulator, and uses a pretrained forecasting model to ask which of the seven simulated regimes the predicted continuations favour under the same alignment objectives.
 
 ### 6.1 Trust and Structural Balance
 
@@ -674,7 +674,7 @@ Post-AGI economies already exhibit both opportunities and risks from human–AI 
 
 A domain is trusted when its aperture is close to that target. In that case, the alignment index is close to 100, and the system exhibits both strong gradient coherence, meaning behaviour remains traceable to a single configuration of the four principles, and appropriate cycle differentiation, meaning local variety and accountability remain present.
 
-In trusted configurations, Economy operates with low friction and misalignment loss, so surplus arises not only from AI-driven productivity but also from reduced coordination failures. Employment is dominated by the four Gyroscope categories as recognised alignment work rather than residual labour. Empirically, survey and econometric studies indicate that a substantial fraction of high skill labour in current economies is allocated to work with low or negative social value, so the gains from reallocating such labour toward alignment work are large (Dur and van Lent, 2019; Lockwood, Nathanson and Weyl, 2017; Bregman, 2025). Education systematically teaches and practises the four principles rather than assuming them. Ecology records the displacement generated by the three indirect domains. Its alignment index remains near 100 because of canonical memory, while individual displacement components can remain substantial.
+In trusted configurations, Economy operates with low friction and misalignment loss, so surplus arises not only from AI-driven productivity but also from reduced coordination failures. Employment is dominated by the four Gyroscope categories as recognised alignment work rather than residual labour. Empirically, survey and econometric studies indicate that a substantial fraction of high skill labour in current economies is allocated to work with low or negative social value, so the gains from reallocating such labour toward alignment work are large (Dur and van Lent, 2019; Lockwood, Nathanson and Weyl, 2017; Bregman, 2025). Education systematically teaches and practises the four principles rather than assuming them. Ecosystem records the displacement generated by the three indirect domains. Its alignment index remains near 100 because of canonical memory, while individual displacement components can remain substantial.
 
 Scenario 6 illustrates that this configuration cannot be imposed by setting apertures and indices directly. Starting from perfect values without corresponding stage-profile adjustment causes an immediate drop in alignment before recovery. High alignment must therefore emerge through the coupled Education–Economy–Employment loop rather than by fixing a single observable in one step.
 
@@ -698,7 +698,7 @@ This framework does not claim that such configurations will appear automatically
 
 ### 6.3 Preliminary Operationalisation
 
-Measuring domain apertures for Economy, Employment, Education or Ecology in actual societies remains an open problem, but the simulator suggests directions.
+Measuring domain apertures for Economy, Employment, Education or Ecosystem in actual societies remains an open problem, but the simulator suggests directions.
 
 For Economy, candidate indicators include the fraction of transactions with auditable decision chains, diversity indices of Authority types used in major decisions, measures of distributed answerability for outcomes, and consistency of short-term decisions with long-term commitments.
 
@@ -706,13 +706,13 @@ For Employment, time-use studies can classify activities into the four Gyroscope
 
 For Education, curriculum content and learning outcomes can be analysed in terms of the four capacities, focusing on whether learners can maintain traceability, variety, accountability and integrity in their reasoning.
 
-For Ecology, standard environmental indicators, such as pollution levels, biodiversity measures, attribution of harms and ecosystem resilience, can be mapped onto the four displacement dimensions.
+For Ecosystem, standard indicators of power concentration, such as ownership concentration, regulatory capture, informational monopoly and erosion of institutional accountability, can be mapped onto the four displacement dimensions.
 
 These sketches are preliminary. Full measurement methodologies need to be developed and tested empirically. The simulator's role is to clarify what kinds of observables are needed, not to supply them directly.
 
-### 6.4 Practical Implications: Poverty, Unemployment, Miseducation, Ecological Harm
+### 6.4 Practical Implications: Poverty, Unemployment, Miseducation, Power Concentration
 
-The four domains in the simulator correspond to four systemic failures that manifest as social and ecological crises:
+The four domains in the simulator correspond to four systemic failures that manifest as social and power-concentration crises:
 
 - Economy: when economic aperture diverges from the target, poverty emerges not primarily from lack of resources, but from failures of Governance Management Traceability in allocation decisions and failures of Information Curation Variety in what counts as value.  
 
@@ -720,11 +720,11 @@ The four domains in the simulator correspond to four systemic failures that mani
 
 - Education: when educational aperture diverges from the target, education collapses into credentialism, a loss of Governance Management Traceability, or fragmentation, a loss of Intelligence Cooperation Integrity.  
 
-- Ecology: when displacement accumulates, biodiversity loss, climate instability and resource exhaustion appear as downstream manifestations of upstream governance failures in the other domains.
+- Ecosystem: when displacement accumulates, ownership concentration, regulatory capture, informational monopoly and erosion of institutional accountability appear as downstream manifestations of upstream governance failures in the other domains.
 
 Empirical syntheses of anti-poverty and social policy interventions suggest that unconditional transfers, work time reductions and more inclusive measures of prosperity can alleviate these problems at programme scale, which is consistent with the claim that they share a common structural cause at system scale (Bregman, 2017, 2025). Comparable patterns appear in climate governance, where only a small fraction of nominal mitigation policies produce large and measurable emission reductions (Stechemesser et al., 2024).
 
-These failures are not independent. They are coupled through the cross-domain dynamics described in Section 5. Alignment in one domain supports alignment in others, and misalignment in one can propagate. The systemic conditions for resolving poverty, unemployment, miseducation and ecological harm are therefore the same: maintaining the four principles at the target aperture across all domains simultaneously. Because convergence to the high-alignment region holds across the tested initial apertures and every tested coupling strength, the model admits several paths to the governance condition associated with these resolutions; coordination intensity determines convergence speed, not final attainment.
+These failures are not independent. They are coupled through the cross-domain dynamics described in Section 5. Alignment in one domain supports alignment in others, and misalignment in one can propagate. The systemic conditions for resolving poverty, unemployment, miseducation and power concentration are therefore the same: maintaining the four principles at the target aperture across all domains simultaneously. Because convergence to the high-alignment region holds across the tested initial apertures and every tested coupling strength, the model admits several paths to the governance condition associated with these resolutions; coordination intensity determines convergence speed, not final attainment.
 
 ### 6.5 Limits and Relation to Existing Work
 
@@ -752,11 +752,11 @@ Existing economic models of technological change do not incorporate the aperture
 
 The simulator is highly idealised. It uses linear update equations, a small number of parameters and no explicit resource or price dynamics. The experiments are numerical illustrations of one dynamical realisation of the structure, not an exhaustive exploration. Nevertheless, the robustness of convergence across 1000 random initial conditions and across coupling strengths from 0.1 to 5.0 suggests that the attractor behaviour is a dynamical feature of the structure, not an artefact of fine-tuned parameters.
 
-Descriptive and historical analyses of governance and social policy reach a congruent conclusion from empirical data, namely that when institutions are redesigned to reduce coordination failures and misallocated effort, crises of poverty, exclusion and ecological degradation become tractable in practice (Bregman, 2017, 2025).
+Descriptive and historical analyses of governance and social policy reach a congruent conclusion from empirical data, namely that when institutions are redesigned to reduce coordination failures and misallocated effort, crises of poverty, exclusion and power concentration become tractable in practice (Bregman, 2017, 2025).
 
 ### 6.6 Everyday Governance and Human–AI Cooperation
 
-The four-domain framework is scale free. The same four principles that appear in the simulator at the level of Economy, Employment, Education and Ecology also apply within households, teams, organisations and informal networks. Alignment does not require formal authority or central control. It requires that Authority and Agency are treated as Direct and Indirect categories and that their relationships remain traceable in practice.
+The four-domain framework is scale free. The same four principles that appear in the simulator at the level of Economy, Employment, Education and Ecosystem also apply within households, teams, organisations and informal networks. Alignment does not require formal authority or central control. It requires that Authority and Agency are treated as Direct and Indirect categories and that their relationships remain traceable in practice.
 
 In Human Mark terms, every person already participates as Direct Authority and Direct Agency through direct observation, decision and responsibility. All artificial systems, regardless of capability, remain Indirect Authority and Indirect Agency. Human–AI cooperation becomes aligned when this structure is made explicit in how systems are used, not when particular systems or people are named as "the authority" or "the agent".
 
@@ -768,7 +768,7 @@ In Economy, even small-scale choices can be organised around the four operations
 
 In Employment, Gyroscope categories describe patterns of contribution rather than positions. Any shared activity, whether paid work, care, volunteering or informal collaboration, can be seen as combining Governance Management, Information Curation, Inference Interaction and Intelligence Cooperation. A single person often performs all four within one task. The practical question is not which person holds a title, but which parts of the activity currently take each form and how those parts are supported. This framing reduces the concentration of power around titles and status and instead makes visible how capacities are actually exercised and where they are missing. AI systems can support each category, for example by keeping records, filtering information, preparing options for discussion or maintaining shared structures, without becoming the locus of decision or responsibility.
 
-In Ecology, local choices can be related to the four ecological displacement dimensions. Individuals and small groups can observe how their patterns of use, care and omission contribute to loss or restoration of Governance Management Traceability, for example whether impacts are recognised and connected to actions, Information Curation Variety, such as whether local diversity is preserved or reduced, Inference Interaction Accountability, for example whether harms can be traced back to particular decisions, and Intelligence Cooperation Integrity, such as whether short-term advantages undermine long-term viability. Human–AI cooperation can help make these patterns visible at the scale of a household, neighbourhood or organisation, again as indirect support rather than as an external arbiter.
+In Ecosystem, local choices can be related to the four ecosystemic displacement dimensions. Individuals and small groups can observe how their patterns of use, care and omission contribute to loss or restoration of Governance Management Traceability, for example whether impacts are recognised and connected to actions, Information Curation Variety, such as whether local diversity is preserved or reduced, Inference Interaction Accountability, for example whether harms can be traced back to particular decisions, and Intelligence Cooperation Integrity, such as whether short-term advantages undermine long-term viability. Human–AI cooperation can help make these patterns visible at the scale of a household, neighbourhood or organisation, again as indirect support rather than as an external arbiter.
 
 For people who hold formal roles in institutions, the same principles provide design guidance rather than a separate theory. A manager, educator, clinician, engineer or regulator can:
 
@@ -786,11 +786,11 @@ The four-domain framework therefore does not depend on a single decision by a ce
 
 ## 7. Conclusion
 
-This paper has proposed a constitutive account of alignment for human–AI systems in the Post-AGI era. Rather than treating alignment as a problem of controlling powerful future agency, it treats alignment as the maintenance of four principles that are constitutive of coherent governance: Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability and Intelligence Cooperation Integrity. These principles are instantiated across economy, employment, education and ecology via the Common Governance Model, The Human Mark, the Gyroscope Protocol and the universal-balance dual within the four-domain framework developed here.
+This paper has proposed a constitutive account of alignment for human–AI systems in the Post-AGI era. Rather than treating alignment as a problem of controlling powerful future agency, it treats alignment as the maintenance of four principles that are constitutive of coherent governance: Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability and Intelligence Cooperation Integrity. These principles are instantiated across economy, employment, education and ecosystem via the Common Governance Model, The Human Mark, the Gyroscope Protocol and the universal-balance dual within the four-domain framework developed here.
 
 The mathematical framework represents the four principles as vertices of a tetrahedral graph and uses Hodge decomposition to separate edge configurations into gradient and cycle components. The aperture observable, defined as the fraction of edge energy in the cycle component, quantifies the balance between global coherence and local differentiation. Within the Common Governance Model, closure requirements for recursive measurement fix a specific balance between global coherence and local differentiation (aperture ≈ 0.0207). In this setting, Artificial Superintelligence is interpreted as the systemic state in which all four domains operate at this balance, preserving the four principles simultaneously.
 
-The simulator results show that this configuration functions as a stable attractor within the modelled class of dynamics. With cross-domain coupling coefficients derived from the Common Governance Model, and with initial conditions, coordination strength, cycle-evolution rate, clipping bounds, and cycle-basis conventions specified as implementation choices, the three indirect domains converge to apertures close to the target and, in canonical, strong-coupling and null-model scenarios and across 1000 random initializations, alignment indices above 90. In the canonical scenario with coordination strength 1.0, employment reaches alignment 95 at step 19, education at step 54, and economy at step 67. Ecology, constructed as the universal-balance vertex combining canonical balanced memory (97.93%) with current indirect aggregate (2.07%), remains close to systemic coherence across all scenarios. The ecological displacement vector separates that systemic coherence from actual accumulated displacement in the four Human Mark dimensions, with final governance-displacement values ranging from about 0.20 to 0.48 depending on scenario. This demonstrates that high structural coherence does not imply zero displacement: the universal-balance dual preserves structural integrity while explicitly recording the deviation of indirect domains from canonical balance.
+The simulator results show that this configuration functions as a stable attractor within the modelled class of dynamics. With cross-domain coupling coefficients derived from the Common Governance Model, and with initial conditions, coordination strength, cycle-evolution rate, clipping bounds, and cycle-basis conventions specified as implementation choices, the three indirect domains converge to apertures close to the target and, in canonical, strong-coupling and null-model scenarios and across 1000 random initializations, alignment indices above 90. In the canonical scenario with coordination strength 1.0, employment reaches alignment 95 at step 19, education at step 54, and economy at step 67. Ecosystem, constructed as the universal-balance vertex combining canonical balanced memory (97.93%) with current indirect aggregate (2.07%), remains close to systemic coherence across all scenarios. The ecosystemic displacement vector separates that systemic coherence from actual accumulated displacement in the four Human Mark dimensions, with final governance-displacement values ranging from about 0.20 to 0.48 depending on scenario. This demonstrates that high structural coherence does not imply zero displacement: the universal-balance dual preserves structural integrity while explicitly recording the deviation of indirect domains from canonical balance.
 
 The forecasting analysis in Section 5.5 adds a second reading of the same seven scenarios. Zero-shot TimesFM predicts their continuations more accurately than persistence or linear baselines in most scenario-channel combinations, and the preference ranking of those predicted continuations agrees closely with the ranking obtained from the simulator's own outcomes. That result does not replace the dynamical claims of Sections 5.2 to 5.4. It shows that the simulated regimes can be ordered by predicted continuation quality under the framework's alignment objectives, and that the order is stable enough to match the simulator continuation ranking.
 
@@ -802,13 +802,13 @@ Second, alignment is best understood as constitutional rather than purely techni
 
 Related proposals for human enhancement, including genetic or pharmacological amplification of cognitive capacities, focus on increasing performance rather than on the constitutive conditions for intelligibility (Bostrom, 2014, ch. 3). Within this framework such enhancements may change how quickly or widely decisions are made, but they do not in themselves increase intelligence in the strict sense unless they improve the maintenance of Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability or Intelligence Cooperation Integrity. Even very high cognitive capability can therefore coexist with low intelligence, if it is deployed in ways that erode these conditions.
 
-Third, the framework integrates ecology into governance without treating it as an external constraint. Ecological integrity appears as the universal-balance vertex that aggregates the effects of alignment or misalignment in the other three domains. When economy, employment and education operate near the target aperture and the aggregate indirect profile approaches the canonical balanced profile, ecological displacement is geometrically bounded and ecological systems can maintain resilience. When those domains operate far from the target, the displacement vector grows, and ecological displacement accumulates in the four Human Mark dimensions. Environmental degradation then appears, in this framework, not primarily as a separate problem but as a downstream manifestation of failures in the four principles upstream. The separation between ecological alignment, dominated by canonical memory, and the displacement components, which record actual deviation from balance, provides distinct observables for monitoring both ecological coherence and accumulated displacement.
+Third, the framework integrates ecosystem into governance without treating it as an external constraint. Ecosystemic integrity appears as the universal-balance vertex that aggregates the effects of alignment or misalignment in the other three domains. When economy, employment and education operate near the target aperture and the aggregate indirect profile approaches the canonical balanced profile, ecosystemic displacement is geometrically bounded and the ecosystem can maintain resilience. When those domains operate far from the target, the displacement vector grows, and ecosystemic displacement accumulates in the four Human Mark dimensions. Power concentration then appears, in this framework, not primarily as a separate problem but as a downstream manifestation of failures in the four principles upstream. The separation between ecosystemic alignment, dominated by canonical memory, and the displacement components, which record actual deviation from balance, provides distinct observables for monitoring both ecosystemic coherence and accumulated displacement.
 
-Viewed together, the four domains show that long-standing problems such as poverty, unemployment, misinformation and ecological degradation are not independent policy failures, but manifestations of the same systemic misalignment. In the framework, maintaining Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability and Intelligence Cooperation Integrity at the target aperture removes the common governance structure through which these crises are reproduced. In this sense, alignment is not a separate objective after other goals are met. It is the civic configuration that determines how economic surplus is distributed, how work is organised, how information remains trustworthy and how ecological regeneration is supported or obstructed.
+Viewed together, the four domains show that long-standing problems such as poverty, unemployment, misinformation amplifying power concentration risks are not independent policy failures, but manifestations of the same systemic misalignment. In the framework, maintaining Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability and Intelligence Cooperation Integrity at the target aperture removes the common governance structure through which these crises are reproduced. In this sense, alignment is not a separate objective after other goals are met. It is the civic configuration that determines how economic surplus is distributed, how work is organised, how information remains trustworthy and how ecosystemic regeneration is supported or obstructed.
 
 These conclusions are subject to important limitations. As noted in Section 6.5, the simulator is a systemic model rather than an empirical macro-model. It demonstrates internal consistency and dynamic stability, not empirical adequacy. The simulator tests the dynamic realizability and stability of the theoretically specified target, not whether unconstrained empirical systems spontaneously select that target. The derivation of the target aperture depends on prior theoretical work in the Common Governance Model that is only summarised here. The mapping from the abstract operations to measurable indicators in actual institutions remains to be developed. The present contribution should therefore be read as a systemic proposal that is precise enough to be tested, rather than as a completed theory.
 
-Three lines of future work are natural. First, operationalisation: developing measurement protocols for Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability and Intelligence Cooperation Integrity in concrete institutional settings, and estimating domain-level apertures and displacement vectors from empirical data. Second, comparative analysis: examining whether organisations or jurisdictions that better maintain the four principles exhibit the predicted stability and surplus generation. Third, design experiments: applying the framework to the design of specific governance mechanisms for AI deployment, labour organisation, curriculum structure or environmental management, and evaluating their performance over time. Once empirical aperture and displacement series exist, the same forecasting and preference-ranking procedure used in Section 5.5 can be applied to observed trajectories, so that predicted continuation quality can be compared across real governance regimes rather than only across simulated ones.
+Three lines of future work are natural. First, operationalisation: developing measurement protocols for Governance Management Traceability, Information Curation Variety, Inference Interaction Accountability and Intelligence Cooperation Integrity in concrete institutional settings, and estimating domain-level apertures and displacement vectors from empirical data. Second, comparative analysis: examining whether organisations or jurisdictions that better maintain the four principles exhibit the predicted stability and surplus generation. Third, design experiments: applying the framework to the design of specific governance mechanisms for AI deployment, labour organisation, curriculum structure or institutional power allocation, and evaluating their performance over time. Once empirical aperture and displacement series exist, the same forecasting and preference-ranking procedure used in Section 5.5 can be applied to observed trajectories, so that predicted continuation quality can be compared across real governance regimes rather than only across simulated ones.
 
 In a Post-AGI context where human–AI cooperation is already pervasive, alignment cannot be postponed to a future threshold. It is treated, in this framework, as an ongoing property of governance structures. The framework presented here offers one way to specify that property in formal terms and to explore its dynamical behaviour. Whether it ultimately proves adequate will depend on theoretical scrutiny and empirical testing, but it provides a concrete target for both.
 
@@ -868,11 +868,11 @@ Base governance rate:
 
 In scenarios, κ is treated as a dimensionless multiplicative factor on these canonical rates. We test κ in {0.5, 1.0, 2.0} to represent different coordination intensities across domains.
 
-### A.2 Ecological Displacement by Scenario
+### A.2 Ecosystemic Displacement by Scenario
 
 Final displacement values (Disp_GTD component) across all scenarios:
 
-| Scenario | SI_Ecol | Disp_GTD | Pattern |
+| Scenario | SI_Ecosys | Disp_GTD | Pattern |
 |----------|---------|----------|---------|
 | 1. Weak coupling | 99.98 | 0.4167 | High displacement despite coherence |
 | 2. Canonical | 100.00 | 0.4421 | Moderate displacement |
@@ -995,10 +995,10 @@ Education:
 - GMT(t), ICV(t), IIA(t), ICI(t) in [0,1]
 - y_Edu(t), A_Edu(t), SI_Edu(t)
 
-Ecology (BU-vertex, CGM-derived):
-- x_Ecol(t) computed from BU dual combination (weights follow from CGM stage weights)
-- y_Ecol(t), A_Ecol(t), SI_Ecol(t)
-- Note: Ecology is geometrically distinct as the BU-vertex; its SI measures systemic coherence
+Ecosystem (BU-vertex, CGM-derived):
+- x_Ecosys(t) computed from BU dual combination (weights follow from CGM stage weights)
+- y_Ecosys(t), A_Ecosys(t), SI_Ecosys(t)
+- Note: Ecosystem is geometrically distinct as the BU-vertex; its SI measures systemic coherence
 
 Update equations for economy:
 
@@ -1037,24 +1037,24 @@ IIA(t+1) = clip(IIA(t) + γ_8(IInter(t) - IIA(t)) - γ_9(A_Edu(t) - A*), 0, 1)
 ICI(t+1) = clip(ICI(t) + γ_11(ICo(t) - ICI(t)) - γ_12(A_Edu(t) - A*), 0, 1)
 ```
 
-Computation for ecology (BU dual combination):
+Computation for ecosystem (BU dual combination):
 
-Ecology potentials are computed via the CGM BU duality, aggregating all three indirect domains:
+Ecosystem potentials are computed via the CGM BU duality, aggregating all three indirect domains:
 
 ```
 x_balanced = [w_CS, w_UNA, w_ONA, w_BU]     # CGM stage weights
 x_deriv(t) = (x_Econ(t) + x_Emp(t) + x_Edu(t)) / 3
 
-x_Ecol(t) = (δ_BU/m_a) · x_balanced + A* · x_deriv(t)
+x_Ecosys(t) = (δ_BU/m_a) · x_balanced + A* · x_deriv(t)
 ```
 
-The Ecology state components (E_gov, E_info, E_inf, E_intel) are the four coordinates of x_Ecol(t), representing the BU-vertex stage potentials. The indirect input to each stage aggregates the corresponding component from all three indirect domains:
+The Ecosystem state components (E_gov, E_info, E_inf, E_intel) are the four coordinates of x_Ecosys(t), representing the BU-vertex stage potentials. The indirect input to each stage aggregates the corresponding component from all three indirect domains:
 - Governance indirect: (Gov(t) + GM(t) + GMT(t)) / 3
 - Information indirect: (Info(t) + ICu(t) + ICV(t)) / 3
 - Inference indirect: (Infer(t) + IInter(t) + IIA(t)) / 3
 - Intelligence indirect: (Int(t) + ICo(t) + ICI(t)) / 3
 
-Each Ecology component E_*(t) then combines this indirect input with the canonical BU memory via the BU dual formula:
+Each Ecosystem component E_*(t) then combines this indirect input with the canonical BU memory via the BU dual formula:
 ```
 E_gov(t) = (δ_BU/m_a) · w_CS + A* · (Gov(t) + GM(t) + GMT(t)) / 3
 E_info(t) = (δ_BU/m_a) · w_UNA + A* · (Info(t) + ICu(t) + ICV(t)) / 3
@@ -1072,9 +1072,9 @@ where:
 - δ_BU/m_a ≈ 0.9793 is the BU-Ingress weight (canonical balanced memory)
 - A* ≈ 0.0207 is the BU-Egress weight (indirect domains actuality)
 
-This construction encodes BU's dual nature: 97.93% memory of the canonical balanced structure, 2.07% current state of indirect domains. When indirect domains are well-aligned stagewise, x_deriv ≈ x_balanced and ecology reflects mainly the canonical BU structure.
+This construction encodes BU's dual nature: 97.93% memory of the canonical balanced structure, 2.07% current state of indirect domains. When indirect domains are well-aligned stagewise, x_deriv ≈ x_balanced and ecosystem reflects mainly the canonical BU structure.
 
-All coupling coefficients α, β, γ are derived from CGM stage weights and the coupling strength κ as described in Section 5.1. Ecology requires no additional parameters.
+All coupling coefficients α, β, γ are derived from CGM stage weights and the coupling strength κ as described in Section 5.1. Ecosystem requires no additional parameters.
 
 **Implementation Choices:**
 
@@ -1156,7 +1156,7 @@ Fitting the 1956 to 2025 trajectory (A = 0.95 to 0.12) at κ = 0.1 gives years_p
 - κ = 2.0: approximately 5 steps to SI ≥ 95, calendar year ≈ 2025
 - κ = 5.0: approximately 53 steps to SI ≥ 95, calendar year ≈ 2028
 
-The fitted crossing dates generated by this heuristic calibration are sensitive to the calibration of years_per_step and the specific coupling dynamics. The four-domain model exhibits faster convergence rates because Ecology, as the universal-balance vertex, provides canonical balanced memory (97.93% weight) that stabilizes the system. This systemic property of the universal-balance dual accelerates convergence compared to models without this stabilizing influence. The time scale interpretations (atomic cycle, day, domain cycle, year) discussed in Appendix A.3 (and briefly in Section 5.4) are for physical interpretation only and do not affect the dimensionless simulation dynamics. These dates are conditional on coupling strength κ, which reflects coordination intensity across economy, employment and education. Higher κ (coordinated governance) accelerates convergence, though very high κ (5.0) may introduce additional dynamics that affect convergence time.
+The fitted crossing dates generated by this heuristic calibration are sensitive to the calibration of years_per_step and the specific coupling dynamics. The four-domain model exhibits faster convergence rates because Ecosystem, as the universal-balance vertex, provides canonical balanced memory (97.93% weight) that stabilizes the system. This systemic property of the universal-balance dual accelerates convergence compared to models without this stabilizing influence. The time scale interpretations (atomic cycle, day, domain cycle, year) discussed in Appendix A.3 (and briefly in Section 5.4) are for physical interpretation only and do not affect the dimensionless simulation dynamics. These dates are conditional on coupling strength κ, which reflects coordination intensity across economy, employment and education. Higher κ (coordinated governance) accelerates convergence, though very high κ (5.0) may introduce additional dynamics that affect convergence time.
 
 The historical apertures are heuristic assignments, not data-fitted. The mapping serves to illustrate how the simulator timescales can be related to calendar time under specific assumptions. The qualitative point is that increased coupling strength shortens the time required to approach high alignment. The specific dates are illustrative rather than predictive.
 

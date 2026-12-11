@@ -338,12 +338,12 @@ This algebraic foundation ensures consistent reasoning structure while preservin
 
 ## 🌐 Gyroscopic Global Governance (GGG): Post-AGI Governance Framework
 
-**A governance framework and simulator showing that aligned human–AI systems can resolve poverty, unemployment, misinformation, and ecological degradation.**
+**A governance framework and simulator showing that aligned human–AI systems can resolve poverty, unemployment, misinformation, and power concentration.**
 Reframes AGI as already-operational human–AI cooperation (not a future threshold) and demonstrates that maintaining four constitutive principles makes aligned governance attainable.
 
 ### The Problem
 
-Current governance discussions treat AGI as a future threshold requiring new controls. But human–AI cooperation already structures economy, employment, education, and ecology. The primary risk is Gradual Disempowerment through Power Concentration displacement, not a sudden autonomous takeover. The real question is therefore not how to constrain future agents, but how to govern existing systems so they resolve rather than amplify crises.
+Current governance discussions treat AGI as a future threshold requiring new controls. But human–AI cooperation already structures economy, employment, education, and ecosystem. The primary risk is Gradual Disempowerment through Power Concentration displacement, not a sudden autonomous takeover. The real question is therefore not how to constrain future agents, but how to govern existing systems so they resolve rather than amplify crises.
 
 ### The Framework
 
@@ -359,7 +359,7 @@ These principles are not policy preferences but constitutive conditions. When ma
 - **Poverty** resolves through coherent surplus distribution
 - **Unemployment** becomes alignment work rather than residual labour
 - **Miseducation** shifts toward epistemic literacy
-- **Ecological degradation** appears as upstream displacement, not an external constraint
+- **Power concentration** appears as upstream displacement, not an external constraint
 
 ### What the Simulator Demonstrates
 
@@ -460,7 +460,7 @@ The simulator tests whether this balanced configuration is attainable. Across 10
 
 ```bibtex
 @misc{ggg_paper2026,
-  title={Gyroscopic Global Governance: Post-AGI Economy, Employment, Education and Ecology},
+  title={Gyroscopic Global Governance: Post-AGI Economy, Employment, Education and Ecosystem},
   author={Korompilias, Basil},
   year={2026},
   publisher={GYROGOVERNANCE},

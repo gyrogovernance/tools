@@ -226,7 +226,7 @@ def construct_edge_vector_with_aperture(
            For Economy: [Gov, Info, Infer, Int]
            For Employment: [GM, ICu, IInter, ICo]
            For Education: [GMT, ICV, IIA, ICI]
-           For Ecology: [E_gov, E_info, E_inf, E_intel]
+           For Ecosystem: [E_gov, E_info, E_inf, E_intel]
         B: 4x6 incidence matrix.
         W: 6x6 weight matrix.
         target_aperture: Desired aperture in (0, 1). If None or 0, returns pure gradient.

@@ -88,7 +88,7 @@ def plot_tetrahedron_schematic(output_dir: Path):
         'Economy\n(CS)': (0.5, 0.9),
         'Employment\n(UNA)': (0.1, 0.3),
         'Education\n(ONA)': (0.9, 0.3),
-        'Ecology\n(BU)': (0.5, 0.1),
+        'Ecosystem\n(BU)': (0.5, 0.1),
     }
     
     colors = ['#2E86AB', '#A23B72', '#F18F01', '#57A773']
