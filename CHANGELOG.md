@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.3-Law_Design] - 2026-12-14
+
+### Summary
+
+THM statutory meta-evaluation program added: class classifications, governance flows, and displacement annotations, with proposed organization and improvements. Gyroscope is presented in the README as a governance ops taxonomy for humans and AI, with the structured reasoning protocol retained as one application.
+
+### Added
+
+*   **Statutory meta-evaluations:** `research/defense/statutes/` with a report template and README. The template follows the system prompt review spine: quote, classify, express in THM Grammar, state status, analyse, propose handling. A statute is reviewed as a governance configuration, the same way system prompts were reviewed.
+*   **Law Design program:** statutory review in THM Grammar as the instrument, organizational documents reviewed against it, and the record assembled into decision datasets published for training and evaluation.
+
+### Changed
+
+*   **Gyroscope presentation:** renamed in the README and citation to **Gyroscope: Governance Ops Taxonomy for Humans and AI**. The chat reasoning protocol, performance validation, and technical specifications are retained as an application section. Published citation identifiers are unchanged.
+
+### Notes
+
+*   Governance analysis names capacities and flows, never responsible persons, per the THM disclaimer.
+
+---
+
 ## [2.2-GGG_Ecosystem] - 2026-12-11
 
 ### Summary

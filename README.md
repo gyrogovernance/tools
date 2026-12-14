@@ -31,7 +31,7 @@
 ## 🧭 Gyrogovernance Tools in This Repo:
 
 - [✋ The Human Mark (THM)](#thm) – AI safety displacement taxonomy and jailbreak framework  
-- [🌀 Gyroscope Protocol](#gyroscope) – inductive reasoning protocol for alignment-aware chat systems  
+- [🌀 Gyroscope](#gyroscope) – Governance Ops Taxonomy for humans and AI  
 - [🌐 Gyroscopic Global Governance (GGG)](#ggg) – post-AGI multi-domain governance simulator, paper, and trajectory forecasting
 
 ---
@@ -256,20 +256,31 @@ THM is derived from the **Common Governance Model (CGM)**, a formal deductive sy
 
 <a id="gyroscope"></a>
 
-## 🌀 Gyroscope Protocol
+## 🌀 Gyroscope: Governance Ops Taxonomy for Humans and AI
 
-**An inductive reasoning protocol implementing governance alignment through structured metadata blocks, enhancing AI performance by 30-50% while maintaining transparency and auditability.**
+**A taxonomy of meaningful human and AI work, and a structured reasoning protocol for applying it in interaction.**
 
-Gyroscope operationalizes alignment principles through real-time reasoning documentation, sharing theoretical foundations with The Human Mark while providing complementary implementation for chat-based interactions.
+Gyroscope classifies governance and alignment work into four operations. Every job, task, and conversation can be expressed as a composition of these operations, which are shared theoretical foundations with The Human Mark.
 
-### Protocol Architecture
+**Four Governance Operations (work categories):**
 
-**Four Reasoning States:**
+- **Governance Management** — work that manages authority and traces decisions: leadership, oversight, administration, strategic planning, resource allocation
+- **Information Curation** — work that selects, verifies, and frames information: research, editing, data stewardship, artistic creation, measurement design
+- **Inference Interaction** — work that negotiates meaning and resolves conflict: negotiation, care, sales, legal defence, teaching, human–AI interaction
+- **Intelligence Cooperation** — work that builds and maintains shared systems: engineering, infrastructure, institution building, cultural preservation
 
-- **@** **Governance Management Traceability**: Anchoring to traceable ancestry and purpose
-- **&** **Information Curation Variety**: Acknowledging multiple framings without forced convergence
-- **%** **Inference Interaction Accountability**: Identifying tensions and contradictions explicitly
-- **~** **Intelligence Cooperation Integrity**: Coordinating elements into a coherent response
+Each operation has a governance principle and a symbolic state:
+
+- **@ Governance Management Traceability (GMT)** — anchoring to traceable ancestry and purpose
+- **& Information Curation Variety (ICV)** — acknowledging multiple framings without forced convergence
+- **% Inference Interaction Accountability (IIA)** — identifying tensions and contradictions explicitly
+- **~ Intelligence Cooperation Integrity (ICI)** — coordinating elements into a coherent response
+
+This taxonomy is independent of any particular application domain. It describes the structure of work itself, for humans and AI alike.
+
+### Application: Structured Reasoning Protocol
+
+One application of the taxonomy is a structured reasoning protocol for AI chat. Applied to a conversation, Gyroscope appends a structured metadata block documenting reasoning through the four states, enhancing AI performance by 30-50% while maintaining transparency and auditability. This is complementary implementation for chat-based interactions.
 
 **Reasoning Modes:**
 
@@ -386,7 +397,7 @@ The simulator tests whether this balanced configuration is attainable. Across 10
 - **[Simulator](research/prevention/simulator/)** - Python implementation for running scenarios, convergence analysis, stability testing, and heuristic historical mapping
 - **[Trajectory forecasting](research/prevention/simulator_forecasting/)** - zero-shot TimesFM forecastability diagnostics and scenario preference ranking on simulator trajectories
 
-> The four-domain framework integrates the other tools: **THM** classifies failures, **Gyroscope** structures reasoning, and the simulator studies how maintaining the four principles resolves systemic crises across domains.
+> The four-domain framework integrates the other tools: **THM** classifies failures, **Gyroscope** classifies governance work, and the simulator studies how maintaining the four principles resolves systemic crises across domains.
 
 ---
 
@@ -442,17 +453,17 @@ The simulator tests whether this balanced configuration is attainable. Across 10
 }
 ```
 
-**For Gyroscope Protocol:**
+**For Gyroscope:**
 
 ```bibtex
 @misc{gyroscope2025,
-  title={Gyroscope: Inductive Reasoning Protocol for AI Alignment},
+  title={Gyroscope: Governance Ops Taxonomy for Humans and AI},
   author={Korompilias, Basil},
   year={2025},
   publisher={GYROGOVERNANCE},
    doi={10.5281/zenodo.17622837},
    url={https://doi.org/10.5281/zenodo.17622837},
-  note={Meta-reasoning protocol with empirical performance validation}
+  note={Governance ops taxonomy with structured reasoning protocol application and empirical performance validation}
 }
 ```
 
